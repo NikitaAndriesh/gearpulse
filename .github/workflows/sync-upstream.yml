@@ -97,7 +97,7 @@ jobs:
           Set-Content -Path "$env:RUNNER_TEMP/pr-body.md" -Value ($lines -join "`n") -Encoding utf8
 
       - name: Create pull request
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@v8
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           commit-message: "chore: sync upstream devices"
