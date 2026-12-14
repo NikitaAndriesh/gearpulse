@@ -903,7 +903,7 @@ fn tester_loop(
         windows_sys::Win32::UI::WindowsAndMessaging::SetWindowLongPtrW(
             hwnd,
             windows_sys::Win32::UI::WindowsAndMessaging::GWLP_USERDATA,
-            (&mut *ctx) as *mut TesterContext as isize,
+            (&mut *ctx) as *mut TesterContext as _, // i32 on 32-bit Windows, isize on 64-bit
         );
 
         if !set_sink(Sink::Tester, hwnd) {
