@@ -9,9 +9,43 @@ permissions:
   contents: write
 
 jobs:
-  release-windows:
+  # One draft release first, so the parallel builds upload into it instead of racing to create their own.
+  create-release:
+    runs-on: ubuntu-latest
+    outputs:
+      release_id: ${{ steps.release.outputs.id }}
+    steps:
+      - name: Create draft release
+        id: release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          id=$(gh api repos/${{ github.repository }}/releases --jq '.[] | select(.tag_name=="${{ github.ref_name }}") | .id' | head -1)
+          if [ -z "$id" ]; then
+            id=$(gh api repos/${{ github.repository }}/releases -X POST \
+              -f tag_name="${{ github.ref_name }}" -f name="GearPulse ${{ github.ref_name }}" \
+              -F draft=true -f body="See [CHANGELOG.md](https://github.com/${{ github.repository }}/blob/main/CHANGELOG.md) for release notes." --jq .id)
+          fi
+          echo "id=$id" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: create-release
     runs-on: windows-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - target: x86_64-pc-windows-msvc
+            arch: x64
+            bundles: nsis,msi
+          - target: i686-pc-windows-msvc
+            arch: x86
+            bundles: nsis,msi
+          # WiX 3 cannot build ARM64 MSI packages, so ARM64 ships the NSIS installer only.
+          - target: aarch64-pc-windows-msvc
+            arch: arm64
+            bundles: nsis
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -24,26 +58,35 @@ jobs:
 
       - name: Set up Rust
         uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
 
       - name: Rust cache
         uses: Swatinem/rust-cache@v2
         with:
           workspaces: src-tauri
+          key: ${{ matrix.target }}
 
       - name: Install dependencies
         run: npm ci
 
-      - name: Build and create draft GitHub release
+      - name: Build installers and upload to the draft release
         uses: tauri-apps/tauri-action@v0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
         with:
-          tagName: ${{ github.ref_name }}
-          releaseName: "GearPulse ${{ github.ref_name }}"
-          releaseBody: "See [CHANGELOG.md](CHANGELOG.md) for release notes."
-          releaseDraft: true
-          prerelease: false
+          releaseId: ${{ needs.create-release.outputs.release_id }}
           includeUpdaterJson: true
-          args: --config src-tauri/tauri.release.conf.json
+          args: --target ${{ matrix.target }} --bundles ${{ matrix.bundles }} --config src-tauri/tauri.release.conf.json
+
+      - name: Upload portable exe
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $version = (Get-Content package.json | ConvertFrom-Json).version
+          $name = "GearPulse_${version}_${{ matrix.arch }}_portable.exe"
+          Copy-Item "src-tauri/target/${{ matrix.target }}/release/GearPulse.exe" $name
+          gh release upload "${{ github.ref_name }}" $name --clobber -R "${{ github.repository }}"
