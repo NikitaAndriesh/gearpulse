@@ -20,7 +20,7 @@
     "@tauri-apps/plugin-shell": "^2.2.1",
     "@tauri-apps/plugin-updater": "^2.14.1",
     "lucide-react": "^1.43.0",
-    "preact": "^10.29.8",
+    "preact": "^11.3.0",
     "xz-decompress": "^0.2.3"
   },
   "devDependencies": {
