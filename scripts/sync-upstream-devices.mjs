@@ -839,7 +839,7 @@ function buildMarkdownSummary(added, sources) {
     for (const device of shown) {
       const vid = parseHex(device.vid) ?? 0;
       const pid = parseHex(device.pid) ?? 0;
-      const model = String(device.name ?? device.model ?? "").replace(/\|/g, "\\|");
+      const model = String(device.name ?? device.model ?? "").replace(/\\/g, "\\\\").replace(/\|/g, "\\|");
       const sources = Array.isArray(device.sources) ? device.sources.join(", ") : "";
       lines.push(`| ${device.brand} | ${model} | \`${hex4(vid)}:${hex4(pid)}\` | ${device.kind} | ${sources} |`);
     }
