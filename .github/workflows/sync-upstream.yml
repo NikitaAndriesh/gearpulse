@@ -1,0 +1,111 @@
+name: Sync upstream devices
+
+# Weekly: pick up new devices from HeadsetControl, BatteryHub and the OpenMouse
+# protocol packages, merge them into src-tauri/data/devices-db.json and open a
+# pull request when anything changed.
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-upstream-devices
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Set up Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Update OpenMouse protocol packages
+        # package.json pins exact versions, so npm update alone cannot cross a
+        # release; install --save-exact @latest moves the pins forward.
+        run: |
+          npm update @openmouse/protocol @openmouse/keyboard-protocol
+          npm install --save-exact @openmouse/protocol@latest @openmouse/keyboard-protocol@latest
+
+      - name: Sync upstream devices
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/sync-upstream-devices.mjs --write --summary-file "$env:RUNNER_TEMP/device-summary.md"
+
+      - name: Type check
+        run: npx tsc --noEmit
+
+      - name: Build
+        run: npm run build
+
+      - name: Rust library tests
+        run: cargo test --manifest-path src-tauri/Cargo.toml --lib
+
+      - name: Compose pull request body
+        shell: pwsh
+        run: |
+          $before = (git show HEAD:package.json | Out-String) | ConvertFrom-Json
+          $after = Get-Content package.json -Raw | ConvertFrom-Json
+          $packages = @("@openmouse/protocol", "@openmouse/keyboard-protocol")
+
+          $rows = @()
+          foreach ($package in $packages) {
+            $old = $before.dependencies.PSObject.Properties[$package].Value
+            $new = $after.dependencies.PSObject.Properties[$package].Value
+            if ("$old" -ne "$new") {
+              $rows += "| ``$package`` | $old | $new |"
+            }
+          }
+
+          $lines = @(
+            "Automated weekly sync of the OpenMouse protocol packages and the upstream device databases (HeadsetControl, BatteryHub).",
+            "",
+            "### Protocol packages"
+          )
+          if ($rows.Count -gt 0) {
+            $lines += ""
+            $lines += "| Package | Before | After |"
+            $lines += "| --- | --- | --- |"
+            $lines += $rows
+          } else {
+            $lines += ""
+            $lines += "No protocol package updates this week."
+          }
+          $lines += ""
+          $lines += "### Devices"
+          $lines += ""
+          $lines += (Get-Content "$env:RUNNER_TEMP/device-summary.md" -Raw)
+
+          Set-Content -Path "$env:RUNNER_TEMP/pr-body.md" -Value ($lines -join "`n") -Encoding utf8
+
+      - name: Create pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: "chore: sync upstream devices"
+          branch: chore/sync-upstream-devices
+          delete-branch: true
+          title: "chore: sync upstream devices"
+          body-path: ${{ runner.temp }}/pr-body.md
+          add-paths: |
+            src-tauri/data/devices-db.json
+            package.json
+            package-lock.json

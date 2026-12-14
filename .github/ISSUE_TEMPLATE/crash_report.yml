@@ -1,0 +1,55 @@
+name: Crash Report
+description: Report an unexpected crash or panic in GearPulse
+title: "[Crash]: "
+labels: ["bug", "crash"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping track down a crash! Please review the pre-filled crash trace and diagnostics below before clicking **Submit new issue**.
+
+  - type: input
+    id: version
+    attributes:
+      label: GearPulse Version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+
+  - type: input
+    id: windows_version
+    attributes:
+      label: Windows Version & Architecture
+      placeholder: "Windows 11 24H2 (Build 26100) · x86_64"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Connected Peripheral(s) (optional)
+      description: Devices connected when the crash happened.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What were you doing when GearPulse closed?
+      description: Any context or actions right before the crash.
+    validations:
+      required: true
+
+  - type: textarea
+    id: crash_log
+    attributes:
+      label: Crash Trace
+      description: Excerpt from %TEMP%\gearpulse-crash.log (local user paths and serials redacted).
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics & Recent Error Log (optional)
+      description: System summary, detected devices, and recent error log lines.
+      render: text

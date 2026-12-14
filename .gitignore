@@ -1,0 +1,18 @@
+# Dependencies & builds
+node_modules/
+dist/
+src-tauri/target/
+
+# Local development & upstream reference checkouts
+tmp-dev/
+
+# Sidecar binaries (downloaded by setup script or CI, keep repo clean if desired; or commit as needed)
+# Note: remove the line below if you want to bundle sidecars in git
+# src-tauri/binaries/*.exe
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

@@ -1,0 +1,228 @@
+/* Scoped styling for vendor gamepad configuration panels, using GearPulse design tokens. */
+
+.gpv-root {
+  display: grid;
+  gap: 14px;
+}
+
+.gpv-banner {
+  display: grid;
+  gap: 6px;
+  padding: 13px 16px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--line-2);
+  background: var(--surface-2);
+}
+
+.gpv-banner--danger {
+  border-color: rgb(255 107 107 / 0.45);
+  background: rgb(255 107 107 / 0.12);
+  color: var(--bad);
+}
+
+.gpv-banner--warn {
+  border-color: rgb(242 184 75 / 0.45);
+  background: rgb(242 184 75 / 0.1);
+  color: var(--warn);
+}
+
+.gpv-banner--ok {
+  border-color: var(--accent-line);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.gpv-banner-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--fs-body);
+  font-weight: 650;
+}
+
+.gpv-banner-body {
+  color: var(--text-2);
+  font-size: var(--fs-meta);
+  line-height: 1.45;
+}
+
+.gpv-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--line-1);
+}
+
+.gpv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.gpv-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--line-1);
+  background: var(--well);
+}
+
+.gpv-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 12px;
+}
+
+.gpv-zone-card {
+  display: grid;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--line-1);
+  background: var(--surface-1);
+}
+
+.gpv-color-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.gpv-color-input {
+  width: 44px;
+  height: 28px;
+  padding: 2px;
+  border-radius: var(--r-sm);
+  border: 1px solid rgb(var(--tint-rgb) / 0.16);
+  background: rgb(var(--tint-rgb) / 0.14);
+  cursor: pointer;
+}
+
+.gpv-curve-wrap {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.gpv-curve-svg {
+  width: 112px;
+  height: 112px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line-2);
+  background: var(--well);
+  flex: none;
+}
+
+.gpv-select {
+  height: 30px;
+  padding: 0 10px;
+  border-radius: var(--r-sm);
+  border: 1px solid rgb(var(--tint-rgb) / 0.16);
+  background: rgb(var(--tint-rgb) / 0.14);
+  color: var(--text-1);
+  font-size: var(--fs-meta);
+}
+
+.gpv-ble-list {
+  display: grid;
+  gap: 8px;
+  padding: 12px 16px;
+}
+
+.gpv-ble-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line-1);
+  background: var(--surface-1);
+}
+
+.gpv-ble-meta {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.gpv-ble-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  color: var(--text-1);
+}
+
+.gpv-ble-sub {
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  color: var(--text-3);
+}
+
+.gpv-badge {
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: var(--fs-small);
+  font-weight: 600;
+}
+
+.gpv-remap-grid {
+  display: grid;
+  gap: 8px;
+}
+
+.gpv-remap-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 12px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line-1);
+  background: var(--surface-1);
+}
+
+.gpv-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 12px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line-2);
+  background: var(--btn);
+  color: var(--text-1);
+  font-size: var(--fs-meta);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.gpv-btn:hover:not(:disabled) {
+  background: var(--btn-hover);
+  border-color: var(--line-3);
+}
+
+.gpv-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.gpv-btn--primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+.gpv-btn--primary:hover:not(:disabled) {
+  filter: brightness(1.06);
+}

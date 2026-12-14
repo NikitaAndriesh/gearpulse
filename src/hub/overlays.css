@@ -1,0 +1,166 @@
+/* ---------------------------------------------------------------------------
+   Floating battery widget (frameless #widget window)
+   --------------------------------------------------------------------------- */
+
+html.is-widget,
+body.is-widget,
+body.is-widget #control-app {
+  height: auto;
+  min-height: 0;
+  background: transparent;
+  overflow: hidden;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+body.is-widget #control-app {
+  display: grid;
+  place-items: center;
+  padding: 2px;
+}
+
+.hub-widget {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: color-mix(in srgb, #0b0b0d 80%, transparent);
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, #ffffff 12%, transparent),
+    0 6px 20px color-mix(in srgb, #000000 45%, transparent);
+  color: #f4f4f5;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  transition: box-shadow var(--t-fast) var(--ease);
+}
+
+.hub-widget:active {
+  cursor: grabbing;
+}
+
+.hub-widget.is-empty {
+  padding: 6px 12px;
+  color: color-mix(in srgb, #f4f4f5 62%, transparent);
+  font-weight: 500;
+}
+
+.hub-widget-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hub-widget-icon {
+  color: color-mix(in srgb, #f4f4f5 62%, transparent);
+}
+
+.hub-widget-value {
+  letter-spacing: 0.01em;
+}
+
+.hub-widget-sep {
+  width: 1px;
+  height: 14px;
+  background: color-mix(in srgb, #ffffff 16%, transparent);
+}
+
+/* ---------------------------------------------------------------------------
+   Toasts, motion & responsive breakpoints
+   --------------------------------------------------------------------------- */
+
+.hub-toast-stack {
+  position: fixed;
+  z-index: 90;
+  inset-inline-end: 20px;
+  bottom: 20px;
+  display: grid;
+  gap: 8px;
+  width: min(360px, calc(100vw - 40px));
+}
+
+.hub-toast {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  background: var(--solid-2);
+  border: 1px solid var(--hub-card-border-hover);
+  box-shadow: var(--shadow-float);
+  font-size: var(--fs-meta);
+  animation: om-rise var(--t-base) var(--ease) both;
+}
+
+.hub-toast-icon {
+  margin-top: -1px;
+  color: var(--text-2);
+  flex: none;
+}
+
+.hub-toast.is-success .hub-toast-icon {
+  color: var(--ok);
+}
+
+.hub-toast.is-error .hub-toast-icon {
+  color: var(--bad);
+}
+
+.hub-toast.is-info .hub-toast-icon {
+  color: var(--info);
+}
+
+.hub-toast-message {
+  color: var(--text-1);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.hub-spin {
+  animation: hub-spin 900ms linear infinite;
+}
+
+@keyframes hub-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hub-spin {
+    animation-duration: 2s;
+  }
+  .hub-toast,
+  .hub-device-card,
+  .hub-battery-fill,
+  .hub-scan-ring,
+  .hub-scan-bar-fill {
+    animation: none;
+    transition: none;
+  }
+}
+
+@media (max-width: 820px) {
+  .hub-page {
+    padding: 20px 18px;
+  }
+  .hub-detail-inner {
+    padding: 9px 18px;
+  }
+  .hub-app-host .om-shell.is-embedded .om-page {
+    padding: 20px 18px;
+  }
+  .hub-titlebar-status {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .hub-db-summary {
+    grid-template-columns: 1fr;
+  }
+}

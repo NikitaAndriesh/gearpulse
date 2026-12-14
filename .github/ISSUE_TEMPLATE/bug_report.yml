@@ -1,0 +1,72 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in GearPulse
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! If you opened this from GearPulse, the version, system, and optional diagnostics are pre-filled below. Review everything before submitting.
+
+  - type: input
+    id: version
+    attributes:
+      label: GearPulse Version
+      description: e.g., 0.1.0 or commit hash
+      placeholder: "0.1.0"
+    validations:
+      required: true
+
+  - type: input
+    id: windows_version
+    attributes:
+      label: Windows Version & Architecture
+      description: e.g., Windows 11 24H2 (Build 26100.2605) · x86_64
+      placeholder: "Windows 11 24H2 (Build 26100) · x86_64"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Affected Peripheral(s) & Connection Type
+      description: Model name, VID:PID if known, and connection (2.4 GHz dongle, Bolt/Unifying, USB, or Bluetooth)
+      placeholder: "Logitech MX Master 3S (Bolt Receiver) / G PRO X 2 LIGHTSPEED"
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: How can we trigger this behavior?
+      placeholder: |
+        1. Open GearPulse
+        2. ...
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen instead?
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics & Recent Error Log (optional)
+      description: Redacted system info and recent error lines (serial numbers and local user paths stripped).
+      render: text
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Environment Checks
+      options:
+        - label: Vendor software (G HUB, Options+, Synapse, iCUE, GG) is closed / not competing for HID access
+        - label: I checked that the issue still occurs after restarting GearPulse

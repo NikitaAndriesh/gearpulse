@@ -1,0 +1,35 @@
+name: Feature Request / Idea
+description: Suggest an improvement, new capability, or UI idea for GearPulse
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share an idea or enhancement for GearPulse! For open-ended questions or brainstorming, you can also use GitHub Discussions.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Idea or Problem Statement
+      description: What would you like GearPulse to do, or what problem would this solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Expected Workflow / Details
+      description: How should it behave or look?
+
+  - type: input
+    id: version
+    attributes:
+      label: GearPulse Version (optional)
+      placeholder: "0.1.0"
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Environment & Connected Devices (optional)
+      render: text

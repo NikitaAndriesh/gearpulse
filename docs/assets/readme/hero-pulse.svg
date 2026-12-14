@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="GearPulse unified native Rust peripheral hub animation">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#0f291e" />
+      <stop offset="55%" stop-color="#0a120e" />
+      <stop offset="100%" stop-color="#070a08" />
+    </radialGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#34d399" stop-opacity="1" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141d18" />
+      <stop offset="100%" stop-color="#0d1410" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .bg { fill: url(#bgGlow); }
+      .grid-line { stroke: #1a2a21; stroke-width: 1; opacity: 0.45; }
+      .card { fill: url(#cardGrad); stroke: #1f3529; stroke-width: 1.2; rx: 10; }
+      .card-core { fill: #0e1a14; stroke: #22c55e; stroke-width: 1.6; rx: 14; }
+      .title { fill: #f0fdf4; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 600; }
+      .sub { fill: #86efac; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 10.5px; opacity: 0.8; }
+      .muted { fill: #9ca3af; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 10.5px; }
+      .core-title { fill: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.3px; }
+      .core-sub { fill: #6ee7b7; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11px; font-weight: 500; }
+      .wire { fill: none; stroke: #1e3a2b; stroke-width: 1.8; }
+      .wire-active { fill: none; stroke: #22c55e; stroke-width: 2; stroke-dasharray: 8 14; animation: flow 2.2s linear infinite; }
+      .wire-active-rev { fill: none; stroke: #34d399; stroke-width: 2; stroke-dasharray: 8 14; animation: flow 2.2s linear infinite; }
+      .ecg { fill: none; stroke: #34d399; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 180; stroke-dashoffset: 180; animation: ecgPulse 2.8s ease-in-out infinite; }
+      .dot-pulse { fill: #22c55e; animation: pulseRing 2.2s ease-in-out infinite; transform-origin: center; }
+      @keyframes flow {
+        from { stroke-dashoffset: 44; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes ecgPulse {
+        0% { stroke-dashoffset: 180; opacity: 0.3; }
+        45% { stroke-dashoffset: 0; opacity: 1; }
+        80% { stroke-dashoffset: -180; opacity: 0.85; }
+        100% { stroke-dashoffset: -180; opacity: 0.2; }
+      }
+      @keyframes pulseRing {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect class="bg" width="960" height="280" rx="16" />
+
+  <!-- Subtle background grid -->
+  <g>
+    <line class="grid-line" x1="0" y1="70" x2="960" y2="70" />
+    <line class="grid-line" x1="0" y1="140" x2="960" y2="140" />
+    <line class="grid-line" x1="0" y1="210" x2="960" y2="210" />
+    <line class="grid-line" x1="240" y1="0" x2="240" y2="280" />
+    <line class="grid-line" x1="480" y1="0" x2="480" y2="280" />
+    <line class="grid-line" x1="720" y1="0" x2="720" y2="280" />
+  </g>
+
+  <!-- Connection wires (Left -> Center) -->
+  <path class="wire" d="M 250 56 C 310 56, 320 124, 368 124" />
+  <path class="wire-active" d="M 250 56 C 310 56, 320 124, 368 124" />
+
+  <path class="wire" d="M 250 140 L 368 140" />
+  <path class="wire-active" d="M 250 140 L 368 140" />
+
+  <path class="wire" d="M 250 224 C 310 224, 320 156, 368 156" />
+  <path class="wire-active" d="M 250 224 C 310 224, 320 156, 368 156" />
+
+  <!-- Connection wires (Center -> Right) -->
+  <path class="wire" d="M 592 124 C 640 124, 650 56, 710 56" />
+  <path class="wire-active-rev" d="M 592 124 C 640 124, 650 56, 710 56" />
+
+  <path class="wire" d="M 592 140 L 710 140" />
+  <path class="wire-active-rev" d="M 592 140 L 710 140" />
+
+  <path class="wire" d="M 592 156 C 640 156, 650 224, 710 224" />
+  <path class="wire-active-rev" d="M 592 156 C 640 156, 650 224, 710 224" />
+
+  <!-- Left Hardware Cards -->
+  <g>
+    <rect class="card" x="32" y="26" width="218" height="60" rx="10" />
+    <circle class="dot-pulse" cx="52" cy="48" r="4" />
+    <text class="title" x="64" y="52">Mice, Keyboards &amp; Gamepads</text>
+    <text class="muted" x="48" y="72">HID++ 2.0 • QMK/VIA • DualSense • Macros</text>
+  </g>
+
+  <g>
+    <rect class="card" x="32" y="110" width="218" height="60" rx="10" />
+    <circle class="dot-pulse" cx="52" cy="132" r="4" />
+    <text class="title" x="64" y="136">Wireless Headsets</text>
+    <text class="muted" x="48" y="156">HeadsetControl • 8 Presets • Verified EQ</text>
+  </g>
+
+  <g>
+    <rect class="card" x="32" y="194" width="218" height="60" rx="10" />
+    <circle class="dot-pulse" cx="52" cy="216" r="4" />
+    <text class="title" x="64" y="220">Battery &amp; Bluetooth</text>
+    <text class="muted" x="48" y="240">WDBM • SetupAPI • 755 Device Entries</text>
+  </g>
+
+  <!-- Center Native Rust Core -->
+  <g filter="url(#glow)">
+    <rect class="card-core" x="368" y="68" width="224" height="144" rx="14" />
+  </g>
+  <rect x="368" y="68" width="224" height="144" rx="14" fill="#0d1912" stroke="#22c55e" stroke-width="1.5" />
+
+  <!-- Pulse Waveform inside Core -->
+  <path class="ecg" d="M 392 114 L 444 114 L 456 92 L 468 134 L 480 84 L 492 126 L 502 114 L 568 114" />
+
+  <text class="core-title" x="480" y="156" text-anchor="middle">GearPulse Core</text>
+  <text class="core-sub" x="480" y="176" text-anchor="middle">Tauri v2 • 100% Native Rust</text>
+  <text class="muted" x="480" y="194" text-anchor="middle">~2.75s detect • 0 sidecars • 0 telemetry</text>
+
+  <!-- Right Capability Cards -->
+  <g>
+    <rect class="card" x="710" y="26" width="218" height="60" rx="10" />
+    <text class="title" x="726" y="50">Thumb Wheel Volume</text>
+    <text class="sub" x="726" y="70">Windows OSD • SmartShift • DPI</text>
+  </g>
+
+  <g>
+    <rect class="card" x="710" y="110" width="218" height="60" rx="10" />
+    <text class="title" x="726" y="134">Hardware EQ &amp; Voice DSP</text>
+    <text class="sub" x="726" y="154">Gate • Compressor • De-esser • Limiter</text>
+  </g>
+
+  <g>
+    <rect class="card" x="710" y="194" width="218" height="60" rx="10" />
+    <text class="title" x="726" y="218">Taskbar Battery Widget</text>
+    <text class="sub" x="726" y="238">Live % • Runtime ETA • History</text>
+  </g>
+</svg>

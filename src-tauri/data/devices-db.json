@@ -1,0 +1,7203 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-13",
+  "devices": [
+    {
+      "vid": "0x046d",
+      "pid": "0x0af7",
+      "name": "Logitech G PRO X 2 LIGHTSPEED",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "logitech_centurion",
+      "capabilities": [
+        "CAP_SIDETONE",
+        "CAP_BATTERY_STATUS",
+        "CAP_INACTIVE_TIME",
+        "CAP_EQUALIZER_PRESET",
+        "CAP_EQUALIZER"
+      ]
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0b45",
+      "name": "Logitech G PRO X 3 LIGHTSPEED",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "logitech_centurion",
+      "capabilities": [
+        "CAP_SIDETONE",
+        "CAP_BATTERY_STATUS",
+        "CAP_INACTIVE_TIME",
+        "CAP_EQUALIZER_PRESET",
+        "CAP_EQUALIZER"
+      ]
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0aa7",
+      "name": "Logitech G PRO Series",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "logitech_hidpp",
+      "capabilities": [
+        "CAP_SIDETONE",
+        "CAP_BATTERY_STATUS",
+        "CAP_INACTIVE_TIME",
+        "CAP_EQUALIZER_PRESET",
+        "CAP_EQUALIZER"
+      ]
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0a87",
+      "name": "Logitech G935",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "logitech_hidpp",
+      "capabilities": [
+        "CAP_SIDETONE",
+        "CAP_BATTERY_STATUS",
+        "CAP_LIGHTS",
+        "CAP_INACTIVE_TIME",
+        "CAP_EQUALIZER",
+        "CAP_EQUALIZER_PRESET"
+      ]
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0a66",
+      "name": "Logitech G533",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "logitech_hidpp",
+      "capabilities": [
+        "CAP_SIDETONE",
+        "CAP_BATTERY_STATUS",
+        "CAP_LIGHTS",
+        "CAP_INACTIVE_TIME"
+      ]
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0ac4",
+      "name": "Logitech G535",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "logitech_hidpp",
+      "capabilities": [
+        "CAP_SIDETONE",
+        "CAP_BATTERY_STATUS",
+        "CAP_INACTIVE_TIME"
+      ]
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0b1c",
+      "name": "Logitech ASTRO A50 X",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "logitech_astro",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_INACTIVE_TIME"
+      ]
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x12e0",
+      "name": "SteelSeries Arctis Nova Pro Wireless",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "steelseries_nova_pro",
+      "capabilities": [
+        "CAP_SIDETONE",
+        "CAP_BATTERY_STATUS",
+        "CAP_CHATMIX_STATUS",
+        "CAP_INACTIVE_TIME",
+        "CAP_EQUALIZER",
+        "CAP_EQUALIZER_PRESET",
+        "CAP_MICROPHONE_MUTE_LED_BRIGHTNESS",
+        "CAP_MICROPHONE_VOLUME",
+        "CAP_VOLUME_LIMITER",
+        "CAP_BT_WHEN_POWERED_ON",
+        "CAP_BT_CALL_VOLUME"
+      ]
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x2202",
+      "name": "SteelSeries Arctis Nova 7",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "steelseries_nova",
+      "capabilities": [
+        "CAP_SIDETONE",
+        "CAP_BATTERY_STATUS",
+        "CAP_CHATMIX_STATUS",
+        "CAP_INACTIVE_TIME",
+        "CAP_EQUALIZER",
+        "CAP_EQUALIZER_PRESET",
+        "CAP_MICROPHONE_MUTE_LED_BRIGHTNESS",
+        "CAP_MICROPHONE_VOLUME",
+        "CAP_VOLUME_LIMITER",
+        "CAP_BT_WHEN_POWERED_ON",
+        "CAP_BT_CALL_VOLUME"
+      ]
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x2232",
+      "name": "SteelSeries Arctis Nova 5",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "steelseries_nova",
+      "capabilities": [
+        "CAP_SIDETONE",
+        "CAP_BATTERY_STATUS",
+        "CAP_CHATMIX_STATUS",
+        "CAP_INACTIVE_TIME",
+        "CAP_EQUALIZER",
+        "CAP_EQUALIZER_PRESET",
+        "CAP_MICROPHONE_VOLUME",
+        "CAP_VOLUME_LIMITER"
+      ]
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x12ad",
+      "name": "SteelSeries Arctis 7",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "steelseries_arctis",
+      "capabilities": [
+        "CAP_SIDETONE",
+        "CAP_BATTERY_STATUS",
+        "CAP_INACTIVE_TIME"
+      ]
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x12c2",
+      "name": "SteelSeries Arctis 9",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "steelseries_arctis",
+      "capabilities": [
+        "CAP_SIDETONE",
+        "CAP_BATTERY_STATUS",
+        "CAP_INACTIVE_TIME",
+        "CAP_CHATMIX_STATUS"
+      ]
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1290",
+      "name": "SteelSeries Arctis Pro Wireless",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "steelseries_arctis",
+      "capabilities": [
+        "CAP_SIDETONE",
+        "CAP_BATTERY_STATUS",
+        "CAP_INACTIVE_TIME",
+        "CAP_CHATMIX_STATUS"
+      ]
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a64",
+      "name": "Corsair Virtuoso RGB Wireless XT",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "corsair_virtuoso",
+      "capabilities": [
+        "CAP_SIDETONE",
+        "CAP_BATTERY_STATUS",
+        "CAP_INACTIVE_TIME",
+        "CAP_LIGHTS"
+      ]
+    },
+    {
+      "vid": "0x03f0",
+      "pid": "0x098d",
+      "name": "HyperX Cloud Alpha Wireless",
+      "brand": "HyperX",
+      "kind": "headset",
+      "protocol": "hyperx_headset",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_INACTIVE_TIME"
+      ]
+    },
+    {
+      "vid": "0x03f0",
+      "pid": "0x08be",
+      "name": "HyperX Cloud Alpha 2 Wireless",
+      "brand": "HyperX",
+      "kind": "headset",
+      "protocol": "hyperx_headset",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_INACTIVE_TIME"
+      ]
+    },
+    {
+      "vid": "0x054c",
+      "pid": "0x0fa8",
+      "name": "Sony INZONE H9 II",
+      "brand": "Sony",
+      "kind": "headset",
+      "protocol": "sony_inzone",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHATMIX_STATUS",
+        "CAP_SIDETONE",
+        "CAP_INACTIVE_TIME",
+        "CAP_VOICE_PROMPTS",
+        "CAP_ANC"
+      ]
+    },
+    {
+      "vid": "0x054c",
+      "pid": "0x0ebf",
+      "name": "Sony INZONE H5",
+      "brand": "Sony",
+      "kind": "headset",
+      "protocol": "sony_inzone",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHATMIX_STATUS",
+        "CAP_SIDETONE",
+        "CAP_MICROPHONE_VOLUME"
+      ]
+    },
+    {
+      "vid": "0x054c",
+      "pid": "0x0d5e",
+      "name": "Sony PULSE 3D",
+      "brand": "Sony",
+      "kind": "headset",
+      "protocol": "sony_pulse",
+      "capabilities": [
+        "CAP_BATTERY_STATUS"
+      ]
+    },
+    {
+      "vid": "0x3329",
+      "pid": "0x4b19",
+      "name": "Audeze Maxwell",
+      "brand": "Audeze",
+      "kind": "headset",
+      "protocol": "audeze_maxwell",
+      "capabilities": [
+        "CAP_SIDETONE",
+        "CAP_SIDETONE_STATUS",
+        "CAP_INACTIVE_TIME",
+        "CAP_VOLUME_LIMITER",
+        "CAP_EQUALIZER_PRESET",
+        "CAP_EQUALIZER",
+        "CAP_BATTERY_STATUS",
+        "CAP_CHATMIX_STATUS",
+        "CAP_VOICE_PROMPTS",
+        "CAP_NOISE_FILTER",
+        "CAP_MICROPHONE_MUTE_STATUS"
+      ]
+    },
+    {
+      "vid": "0x3329",
+      "pid": "0x4b29",
+      "name": "Audeze Maxwell 2",
+      "brand": "Audeze",
+      "kind": "headset",
+      "protocol": "audeze_maxwell",
+      "capabilities": [
+        "CAP_SIDETONE",
+        "CAP_SIDETONE_STATUS",
+        "CAP_INACTIVE_TIME",
+        "CAP_EQUALIZER_PRESET",
+        "CAP_BATTERY_STATUS",
+        "CAP_CHATMIX_STATUS",
+        "CAP_VOICE_PROMPTS",
+        "CAP_NOISE_FILTER",
+        "CAP_MICROPHONE_MUTE_STATUS"
+      ]
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x1014",
+      "name": "Razer BlackShark V2 Pro (PlayStation)",
+      "brand": "Razer",
+      "kind": "headset",
+      "protocol": "razer_blackshark",
+      "capabilities": [
+        "CAP_BATTERY_STATUS"
+      ]
+    },
+    {
+      "vid": "0x1395",
+      "pid": "0x009a",
+      "name": "Sennheiser GSP 370",
+      "brand": "Sennheiser",
+      "kind": "headset",
+      "protocol": "sennheiser_gsp",
+      "capabilities": [
+        "CAP_SIDETONE",
+        "CAP_BATTERY_STATUS"
+      ]
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0c9b",
+      "name": "Logitech PRO X SUPERLIGHT 2",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "logitech_hidpp",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0c95",
+      "name": "Logitech G502 X PLUS",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "logitech_hidpp",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0c9a",
+      "name": "Logitech G PRO 2 LIGHTSPEED",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "logitech_hidpp",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0c98",
+      "name": "Logitech G502 X LIGHTSPEED",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "logitech_hidpp",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc548",
+      "name": "Logitech MX Master 3S (Logi Bolt receiver)",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "logitech_hidpp",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x00c1",
+      "name": "Razer Viper V3 Pro",
+      "brand": "Razer",
+      "kind": "mouse",
+      "protocol": "razer_hyperspeed",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x00b7",
+      "name": "Razer DeathAdder V3 Pro",
+      "brand": "Razer",
+      "kind": "mouse",
+      "protocol": "razer_hyperspeed",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x00a6",
+      "name": "Razer Viper V2 Pro",
+      "brand": "Razer",
+      "kind": "mouse",
+      "protocol": "razer_hyperspeed",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x00e6",
+      "name": "Razer Viper V4 Pro",
+      "brand": "Razer",
+      "kind": "mouse",
+      "protocol": "razer_hyperspeed",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1838",
+      "name": "SteelSeries Aerox 3 Wireless",
+      "brand": "SteelSeries",
+      "kind": "mouse",
+      "protocol": "steelseries_rival",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1858",
+      "name": "SteelSeries Aerox 9 Wireless",
+      "brand": "SteelSeries",
+      "kind": "mouse",
+      "protocol": "steelseries_rival",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1840",
+      "name": "SteelSeries Prime Wireless",
+      "brand": "SteelSeries",
+      "kind": "mouse",
+      "protocol": "steelseries_rival",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x258a",
+      "pid": "0x2011",
+      "name": "Glorious Model O Wireless",
+      "brand": "Glorious",
+      "kind": "mouse",
+      "protocol": "glorious_sinowealth",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x258a",
+      "pid": "0x2012",
+      "name": "Glorious Model D Wireless",
+      "brand": "Glorious",
+      "kind": "mouse",
+      "protocol": "glorious_sinowealth",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x3554",
+      "pid": "0xf50d",
+      "name": "Lamzu Atlantis (2.4 GHz receiver)",
+      "brand": "Lamzu",
+      "kind": "mouse",
+      "protocol": "compx",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x25a7",
+      "pid": "0xfa7c",
+      "name": "Pulsar X2 Wireless",
+      "brand": "Pulsar",
+      "kind": "mouse",
+      "protocol": "compx_pulsar",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0610",
+      "name": "Keychron Q1 Pro",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "keychron_via",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x02d5",
+      "name": "Razer BlackWidow V4 Tenkeyless HyperSpeed",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "razer_hyperspeed",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0296",
+      "name": "Razer DeathStalker V2 Pro Tenkeyless",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "razer_hyperspeed",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS"
+      ]
+    },
+    {
+      "vid": "0x054c",
+      "pid": "0x0ce6",
+      "name": "Sony DualSense Wireless Controller",
+      "brand": "Sony",
+      "kind": "controller",
+      "protocol": "dualsense_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS",
+        "CAP_RUMBLE",
+        "CAP_TOUCHPAD",
+        "CAP_LIGHTBAR"
+      ]
+    },
+    {
+      "vid": "0x054c",
+      "pid": "0x0df2",
+      "name": "Sony DualSense Edge Wireless Controller",
+      "brand": "Sony",
+      "kind": "controller",
+      "protocol": "dualsense_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS",
+        "CAP_RUMBLE",
+        "CAP_TOUCHPAD",
+        "CAP_LIGHTBAR"
+      ]
+    },
+    {
+      "vid": "0x057e",
+      "pid": "0x2009",
+      "name": "Nintendo Switch Pro Controller",
+      "brand": "Nintendo",
+      "kind": "controller",
+      "protocol": "switch_pro_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS",
+        "CAP_RUMBLE",
+        "CAP_GYRO"
+      ]
+    },
+    {
+      "vid": "0x373e",
+      "pid": "0x0009",
+      "name": "Arbiter Studio Akitsu",
+      "brand": "Arbiter Studio",
+      "kind": "mouse",
+      "protocol": "wdbm:arbiter",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373e",
+      "pid": "0x000a",
+      "name": "Arbiter Studio Akitsu",
+      "brand": "Arbiter Studio",
+      "kind": "mouse",
+      "protocol": "wdbm:arbiter",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373e",
+      "pid": "0x0038",
+      "name": "Arbiter Studio Akitsu 3950",
+      "brand": "Arbiter Studio",
+      "kind": "mouse",
+      "protocol": "wdbm:arbiter",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373e",
+      "pid": "0x0039",
+      "name": "Arbiter Studio Akitsu 3950",
+      "brand": "Arbiter Studio",
+      "kind": "mouse",
+      "protocol": "wdbm:arbiter",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373e",
+      "pid": "0x0066",
+      "name": "Arbiter Studio Akitsu Medium",
+      "brand": "Arbiter Studio",
+      "kind": "mouse",
+      "protocol": "wdbm:arbiter",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373e",
+      "pid": "0x0067",
+      "name": "Arbiter Studio Akitsu Medium",
+      "brand": "Arbiter Studio",
+      "kind": "mouse",
+      "protocol": "wdbm:arbiter",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b05",
+      "pid": "0x1845",
+      "name": "ROG Gladius II",
+      "brand": "ASUS",
+      "kind": "mouse",
+      "protocol": "openmouse:asus",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b05",
+      "pid": "0x18dd",
+      "name": "ROG Gladius II Core",
+      "brand": "ASUS",
+      "kind": "mouse",
+      "protocol": "openmouse:asus",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b05",
+      "pid": "0x1910",
+      "name": "TUF Gaming M3",
+      "brand": "ASUS",
+      "kind": "mouse",
+      "protocol": "openmouse:asus",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b05",
+      "pid": "0x1a70",
+      "name": "ROG Gladius III Wireless AimPoint",
+      "brand": "ASUS",
+      "kind": "mouse",
+      "protocol": "openmouse:asus",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b05",
+      "pid": "0x1a72",
+      "name": "ROG Gladius III Wireless AimPoint",
+      "brand": "ASUS",
+      "kind": "mouse",
+      "protocol": "openmouse:asus",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b05",
+      "pid": "0x1a88",
+      "name": "ROG Strix Impact III",
+      "brand": "ASUS",
+      "kind": "mouse",
+      "protocol": "openmouse:asus",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1044",
+      "name": "ATK RS7",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1048",
+      "name": "ATK68 V2 Pro",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x105c",
+      "name": "MADLIONS MAD68 HE",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1082",
+      "name": "EDGE 60HE ULTIMATE",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x108e",
+      "name": "ATK EDGE75",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1090",
+      "name": "ATK EDGE75",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x109c",
+      "name": "ATK RS6 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x109d",
+      "name": "ATK RS6 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x109e",
+      "name": "ATK RS6 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x10af",
+      "name": "EDGE 60HE ULTIMATE",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x10b0",
+      "name": "EDGE 60HE ULTIMATE",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1112",
+      "name": "ATK68 V3",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1114",
+      "name": "EDGE 60HE ULTIMATE",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x111e",
+      "name": "ATK A87 PRO",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x111f",
+      "name": "ATK A87 PRO",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x113b",
+      "name": "EDGE 63HE ULTIMATE",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x113c",
+      "name": "EDGE 63HE ULTIMATE",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x113d",
+      "name": "EDGE 63HE ULTIMATE",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x114d",
+      "name": "ATK A98",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x114e",
+      "name": "ATK A98",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1151",
+      "name": "ATK A98",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1152",
+      "name": "ATK A98",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x115f",
+      "name": "EDGE 60HE ULTIMATE",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1160",
+      "name": "EDGE 60HE ULTIMATE",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1161",
+      "name": "EDGE 60HE ULTIMATE",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1162",
+      "name": "ATK RS6 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1163",
+      "name": "ATK RS6 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1164",
+      "name": "ATK RS6 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1168",
+      "name": "EDGE 63HE ULTIMATE",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1169",
+      "name": "EDGE 63HE ULTIMATE",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x116a",
+      "name": "EDGE 63HE ULTIMATE",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x116b",
+      "name": "ATK68 V3",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1174",
+      "name": "ATK RS7 V2 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1197",
+      "name": "ATK RS7 V2 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1198",
+      "name": "ATK RS7 V2 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x119a",
+      "name": "ATK68 RX",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11a8",
+      "name": "ATK RS7 V2 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11ad",
+      "name": "ATK RS7 V2 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11ae",
+      "name": "ATK RS7 V2 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11af",
+      "name": "ATK RS7 V2 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11b0",
+      "name": "ATK RS7 V2 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11b8",
+      "name": "ATK RS6 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11b9",
+      "name": "ATK RS6 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11ba",
+      "name": "ATK RS7 V2 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11c0",
+      "name": "ATK68 RX",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11c1",
+      "name": "ATK68 RX",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11c5",
+      "name": "ATK60 RX",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11c6",
+      "name": "ATK60 RX",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11c7",
+      "name": "ATK60 RX",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11d0",
+      "name": "ATK RS6 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11d6",
+      "name": "ATK RS6 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11da",
+      "name": "ATK RS7 V2 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11df",
+      "name": "ATK RS7 V2 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11e0",
+      "name": "ATK RS7 Turbo",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11e1",
+      "name": "ATK RS7 Turbo",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11e6",
+      "name": "ATK68 V3",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11e8",
+      "name": "ATK RS6 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11e9",
+      "name": "ATK RS6 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11ea",
+      "name": "ATK RS6 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11eb",
+      "name": "ATK RS6 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x11fc",
+      "name": "ATK60 RX",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1206",
+      "name": "ATK EDGE75",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1209",
+      "name": "ATK RS6 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x120f",
+      "name": "ATK RS6 +",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1210",
+      "name": "ATK RS6 +",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1220",
+      "name": "ATK RS7 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1221",
+      "name": "ATK RS7 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x122b",
+      "name": "ATK RS7 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x122c",
+      "name": "ATK RS8 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x122e",
+      "name": "ATK RS8 TURBO",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x122f",
+      "name": "ATK RS8 TURBO",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1231",
+      "name": "ATK A87 PRO",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1241",
+      "name": "ATK A87 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1242",
+      "name": "ATK A87 Ultra 2.4G",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1243",
+      "name": "ATK A98 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1244",
+      "name": "ATK A98 Ultra 2.4G",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1247",
+      "name": "ATK V75X Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x124b",
+      "name": "ATK V75X Ultra 2.4G",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1254",
+      "name": "ATK RS8 Neo",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1255",
+      "name": "ATK RS8 Neo 2.4G",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1257",
+      "name": "ATK RS7 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1258",
+      "name": "ATK RS7 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1259",
+      "name": "ATK RS6 Cube",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x125b",
+      "name": "ATK RS6 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x125c",
+      "name": "ATK RS6 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x125d",
+      "name": "VELOTA FUZZY 60 V2",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1267",
+      "name": "VELOTA FUZZY 60 V2",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x126a",
+      "name": "RS 63 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x126b",
+      "name": "RS 63 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1294",
+      "name": "ATK RS6 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1295",
+      "name": "ATK RS7 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x12a0",
+      "name": "ATK RS8 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x12a1",
+      "name": "ATK RS8 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x12a6",
+      "name": "VELOTA FUZZY 63",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x12ad",
+      "name": "ATK Keyboard",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x12ae",
+      "name": "ATK Keyboard",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x12c0",
+      "name": "ATK Keyboard",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x12c1",
+      "name": "ATK RS7 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x12ca",
+      "name": "ATK RS8 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x12cb",
+      "name": "ATK RS8 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x12eb",
+      "name": "EDGE 60HE ULTIMATE",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x12f0",
+      "name": "ATK RS6 Cube",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x12fc",
+      "name": "ATK Keyboard",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x12fd",
+      "name": "ATK Keyboard",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x12fe",
+      "name": "ATK RS6 +",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1335",
+      "name": "ATK RS7 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1336",
+      "name": "ATK RS7 V2 Ultra",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x373b",
+      "pid": "0x1339",
+      "name": "ATK RS7 Air",
+      "brand": "ATK",
+      "kind": "keyboard",
+      "protocol": "openmouse:atk",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3329",
+      "pid": "0x4b18",
+      "name": "Audeze Maxwell",
+      "brand": "Audeze",
+      "kind": "headset",
+      "protocol": "headsetcontrol:audeze_maxwell",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3329",
+      "pid": "0x4b1a",
+      "name": "Audeze Maxwell",
+      "brand": "Audeze",
+      "kind": "headset",
+      "protocol": "wdbm:audeze",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3329",
+      "pid": "0x4b1e",
+      "name": "Audeze Maxwell",
+      "brand": "Audeze",
+      "kind": "headset",
+      "protocol": "headsetcontrol:audeze_maxwell",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3329",
+      "pid": "0x4b28",
+      "name": "Audeze Maxwell 2",
+      "brand": "Audeze",
+      "kind": "headset",
+      "protocol": "headsetcontrol:audeze_maxwell2",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3329",
+      "pid": "0x4ba9",
+      "name": "Audeze Maxwell 2",
+      "brand": "Audeze",
+      "kind": "headset",
+      "protocol": "headsetcontrol:audeze_maxwell2",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a14",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a16",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a17",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a1a",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a1d",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a2b",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a38",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a3d",
+      "name": "Corsair Virtuoso XT/SE",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_virtuoso_xt",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a3e",
+      "name": "Corsair Virtuoso XT/SE",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_virtuoso_xt",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a4f",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a51",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a52",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a55",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a56",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a62",
+      "name": "Corsair Virtuoso XT/SE",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_virtuoso_xt",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a75",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x0a97",
+      "name": "Corsair Wireless V2 Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_v2w",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x1b1c",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x1b23",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x1b27",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x1b29",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x1b2a",
+      "name": "Corsair Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_rich",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x1b4c",
+      "name": "IRONCLAW RGB WIRELESS",
+      "brand": "Corsair",
+      "kind": "mouse",
+      "protocol": "openmouse:corsair",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x1be3",
+      "name": "SCIMITAR RGB ELITE",
+      "brand": "Corsair",
+      "kind": "mouse",
+      "protocol": "openmouse:corsair",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x2a02",
+      "name": "Corsair Wireless V2 Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_v2w",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x2a08",
+      "name": "Corsair Wireless V2 Headset Device",
+      "brand": "Corsair",
+      "kind": "headset",
+      "protocol": "headsetcontrol:corsair_void_v2w",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1b1c",
+      "pid": "0x2b22",
+      "name": "SCIMITAR ELITE WIRELESS SE",
+      "brand": "Corsair",
+      "kind": "mouse",
+      "protocol": "openmouse:corsair",
+      "capabilities": []
+    },
+    {
+      "vid": "0x260d",
+      "pid": "0x1074",
+      "name": "DAREU EM901X",
+      "brand": "DAREU",
+      "kind": "other",
+      "protocol": "wdbm:dareu",
+      "capabilities": []
+    },
+    {
+      "vid": "0x260d",
+      "pid": "0x1090",
+      "name": "DAREU EM901X",
+      "brand": "DAREU",
+      "kind": "other",
+      "protocol": "wdbm:dareu",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3367",
+      "pid": "0x1903",
+      "name": "Endgame Gear XM1r",
+      "brand": "Endgame Gear",
+      "kind": "mouse",
+      "protocol": "openmouse:endgame-gear",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3367",
+      "pid": "0x1905",
+      "name": "Endgame Gear OP1 RGB",
+      "brand": "Endgame Gear",
+      "kind": "mouse",
+      "protocol": "openmouse:endgame-gear",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3367",
+      "pid": "0x1906",
+      "name": "Endgame Gear OP1",
+      "brand": "Endgame Gear",
+      "kind": "mouse",
+      "protocol": "openmouse:endgame-gear",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3367",
+      "pid": "0x1964",
+      "name": "Endgame Gear OP1 8K",
+      "brand": "Endgame Gear",
+      "kind": "mouse",
+      "protocol": "openmouse:endgame-gear",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3367",
+      "pid": "0x1966",
+      "name": "Endgame Gear XM2 8K",
+      "brand": "Endgame Gear",
+      "kind": "mouse",
+      "protocol": "openmouse:endgame-gear",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3367",
+      "pid": "0x1968",
+      "name": "Endgame Gear XM2w 4k",
+      "brand": "Endgame Gear",
+      "kind": "mouse",
+      "protocol": "wdbm:endgame",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3367",
+      "pid": "0x1972",
+      "name": "Endgame Gear OP1w 4k",
+      "brand": "Endgame Gear",
+      "kind": "mouse",
+      "protocol": "wdbm:endgame",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3367",
+      "pid": "0x1976",
+      "name": "Endgame Gear OP1 8K Purple Frost",
+      "brand": "Endgame Gear",
+      "kind": "mouse",
+      "protocol": "openmouse:endgame-gear",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3367",
+      "pid": "0x1978",
+      "name": "Endgame Gear OP1 8K v2",
+      "brand": "Endgame Gear",
+      "kind": "mouse",
+      "protocol": "openmouse:endgame-gear",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3367",
+      "pid": "0x1980",
+      "name": "Endgame Gear XM2 8K v2",
+      "brand": "Endgame Gear",
+      "kind": "mouse",
+      "protocol": "openmouse:endgame-gear",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3367",
+      "pid": "0x1982",
+      "name": "Endgame Gear XM2w 4k v2",
+      "brand": "Endgame Gear",
+      "kind": "mouse",
+      "protocol": "wdbm:endgame",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3367",
+      "pid": "0x1984",
+      "name": "Endgame Gear OP1w 4k v2",
+      "brand": "Endgame Gear",
+      "kind": "mouse",
+      "protocol": "wdbm:endgame",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3367",
+      "pid": "0x1988",
+      "name": "Endgame Gear EL1",
+      "brand": "Endgame Gear",
+      "kind": "mouse",
+      "protocol": "openmouse:endgame-gear",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1395",
+      "pid": "0x0101",
+      "name": "EPOS H3PRO Hybrid",
+      "brand": "EPOS",
+      "kind": "headset",
+      "protocol": "headsetcontrol:epos_h3pro_hybrid",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1395",
+      "pid": "0x0303",
+      "name": "EPOS H3PRO Hybrid",
+      "brand": "EPOS",
+      "kind": "headset",
+      "protocol": "headsetcontrol:epos_h3pro_hybrid",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3142",
+      "pid": "0x00c3",
+      "name": "FIFINE HT6 Wireless",
+      "brand": "FIFINE",
+      "kind": "headset",
+      "protocol": "headsetcontrol:fifine_ht6",
+      "capabilities": []
+    },
+    {
+      "vid": "0x258a",
+      "pid": "0x0033",
+      "name": "Model D / D-",
+      "brand": "Glorious",
+      "kind": "mouse",
+      "protocol": "openmouse:glorious-sinowealth",
+      "capabilities": []
+    },
+    {
+      "vid": "0x258a",
+      "pid": "0x0036",
+      "name": "Model O / O-",
+      "brand": "Glorious",
+      "kind": "mouse",
+      "protocol": "openmouse:glorious-sinowealth",
+      "capabilities": []
+    },
+    {
+      "vid": "0x258a",
+      "pid": "0x201b",
+      "name": "Model O2 Pro 4K/8K",
+      "brand": "Glorious",
+      "kind": "mouse",
+      "protocol": "openmouse:glorious-core2",
+      "capabilities": []
+    },
+    {
+      "vid": "0x258a",
+      "pid": "0x201c",
+      "name": "Model D2 Pro 4K/8K",
+      "brand": "Glorious",
+      "kind": "mouse",
+      "protocol": "openmouse:glorious-core2",
+      "capabilities": []
+    },
+    {
+      "vid": "0x258a",
+      "pid": "0x2035",
+      "name": "Model O2 Pro 4K/8K Wireless receiver",
+      "brand": "Glorious",
+      "kind": "mouse",
+      "protocol": "openmouse:glorious-core2",
+      "capabilities": []
+    },
+    {
+      "vid": "0x258a",
+      "pid": "0x2036",
+      "name": "Model D2 Pro 4K/8K Wireless receiver",
+      "brand": "Glorious",
+      "kind": "mouse",
+      "protocol": "openmouse:glorious-core2",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3794",
+      "pid": "0xa000",
+      "name": "Model O Eternal",
+      "brand": "Glorious",
+      "kind": "mouse",
+      "protocol": "openmouse:glorious-sinowealth",
+      "capabilities": []
+    },
+    {
+      "vid": "0x03f0",
+      "pid": "0x018b",
+      "name": "HyperX Cloud II Wireless",
+      "brand": "HyperX",
+      "kind": "headset",
+      "protocol": "headsetcontrol:hyperx_cloud_2_wireless",
+      "capabilities": []
+    },
+    {
+      "vid": "0x03f0",
+      "pid": "0x02cc",
+      "name": "HyperX Cloud III S Wireless",
+      "brand": "HyperX",
+      "kind": "headset",
+      "protocol": "headsetcontrol:hyperx_cloud_3s_wireless",
+      "capabilities": []
+    },
+    {
+      "vid": "0x03f0",
+      "pid": "0x03cc",
+      "name": "HyperX Cloud 3",
+      "brand": "HyperX",
+      "kind": "headset",
+      "protocol": "headsetcontrol:hyperx_cloud_3",
+      "capabilities": []
+    },
+    {
+      "vid": "0x03f0",
+      "pid": "0x0696",
+      "name": "HyperX Cloud II Wireless",
+      "brand": "HyperX",
+      "kind": "headset",
+      "protocol": "headsetcontrol:hyperx_cloud_2_wireless",
+      "capabilities": []
+    },
+    {
+      "vid": "0x03f0",
+      "pid": "0x089d",
+      "name": "HyperX Cloud 3",
+      "brand": "HyperX",
+      "kind": "headset",
+      "protocol": "headsetcontrol:hyperx_cloud_3",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0951",
+      "pid": "0x16c4",
+      "name": "HyperX Cloud Flight Wireless",
+      "brand": "HyperX",
+      "kind": "headset",
+      "protocol": "headsetcontrol:hyperx_cloud_flight",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0951",
+      "pid": "0x16ed",
+      "name": "HyperX Cloud Alpha S",
+      "brand": "HyperX",
+      "kind": "headset",
+      "protocol": "headsetcontrol:hyperx_cloud_alpha_s",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0951",
+      "pid": "0x1718",
+      "name": "HyperX Cloud II Wireless (Kingston)",
+      "brand": "HyperX",
+      "kind": "headset",
+      "protocol": "headsetcontrol:hyperx_cloud_2_wireless_kingston",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0951",
+      "pid": "0x1723",
+      "name": "HyperX Cloud Flight Wireless",
+      "brand": "HyperX",
+      "kind": "headset",
+      "protocol": "headsetcontrol:hyperx_cloud_flight",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b0e",
+      "pid": "0x24c7",
+      "name": "Jabra Link 380 (paired headset)",
+      "brand": "Jabra",
+      "kind": "headset",
+      "protocol": "headsetcontrol:jabra_link_380",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b0e",
+      "pid": "0x24c8",
+      "name": "Jabra Link 380 (paired headset)",
+      "brand": "Jabra",
+      "kind": "headset",
+      "protocol": "headsetcontrol:jabra_link_380",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b0e",
+      "pid": "0x24c9",
+      "name": "Jabra Link 380 (paired headset)",
+      "brand": "Jabra",
+      "kind": "headset",
+      "protocol": "headsetcontrol:jabra_link_380",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b0e",
+      "pid": "0x24ca",
+      "name": "Jabra Link 380 (paired headset)",
+      "brand": "Jabra",
+      "kind": "headset",
+      "protocol": "headsetcontrol:jabra_link_380",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b0e",
+      "pid": "0x2517",
+      "name": "Jabra Evolve2 65 Flex (USB)",
+      "brand": "Jabra",
+      "kind": "headset",
+      "protocol": "headsetcontrol:jabra_evolve2_65_flex",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b0e",
+      "pid": "0x2518",
+      "name": "Jabra Evolve2 65 Flex (USB)",
+      "brand": "Jabra",
+      "kind": "headset",
+      "protocol": "headsetcontrol:jabra_evolve2_65_flex",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b0e",
+      "pid": "0x2519",
+      "name": "Jabra Evolve2 65 Flex (USB)",
+      "brand": "Jabra",
+      "kind": "headset",
+      "protocol": "headsetcontrol:jabra_evolve2_65_flex",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b0e",
+      "pid": "0x2546",
+      "name": "Jabra Evolve3 75 (USB)",
+      "brand": "Jabra",
+      "kind": "headset",
+      "protocol": "headsetcontrol:jabra_evolve3_75",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b0e",
+      "pid": "0x2547",
+      "name": "Jabra Evolve3 75 (USB)",
+      "brand": "Jabra",
+      "kind": "headset",
+      "protocol": "headsetcontrol:jabra_evolve3_75",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b0e",
+      "pid": "0x2548",
+      "name": "Jabra Evolve3 75 (USB)",
+      "brand": "Jabra",
+      "kind": "headset",
+      "protocol": "headsetcontrol:jabra_evolve3_75",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b0e",
+      "pid": "0x2e50",
+      "name": "Jabra Link 390 (paired headset)",
+      "brand": "Jabra",
+      "kind": "headset",
+      "protocol": "headsetcontrol:jabra_link_390",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b0e",
+      "pid": "0x2e51",
+      "name": "Jabra Link 390 (paired headset)",
+      "brand": "Jabra",
+      "kind": "headset",
+      "protocol": "headsetcontrol:jabra_link_390",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b0e",
+      "pid": "0x2e56",
+      "name": "Jabra Link 390 (paired headset)",
+      "brand": "Jabra",
+      "kind": "headset",
+      "protocol": "headsetcontrol:jabra_link_390",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0b0e",
+      "pid": "0x2e57",
+      "name": "Jabra Link 390 (paired headset)",
+      "brand": "Jabra",
+      "kind": "headset",
+      "protocol": "headsetcontrol:jabra_link_390",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0402",
+      "name": "Keychron P1 HE DAYZ",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0403",
+      "name": "Keychron P1 HE DAYZ",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x040c",
+      "name": "Keychron J3 HE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0416",
+      "name": "Keychron J2 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0417",
+      "name": "Keychron J8 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0418",
+      "name": "Keychron J8 HE 8K ISO",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0419",
+      "name": "Keychron J8 HE 8K JIS",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x041b",
+      "name": "Keychron J14 HE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x041c",
+      "name": "Keychron J12 HE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x041e",
+      "name": "Keychron J5 HE ANSI KNOB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x041f",
+      "name": "Keychron J4 HE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0429",
+      "name": "Keychron J15 HE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x042f",
+      "name": "Keychron V1 HE ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x043b",
+      "name": "Keychron C3 Pro HE ANSI RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0441",
+      "name": "Keychron V6 HE ANSI KNOB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0445",
+      "name": "Keychron J5 TMR ANSI KNOB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0446",
+      "name": "Keychron J5 HE 8K ISO",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0449",
+      "name": "Keychron J2 TMR",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x044a",
+      "name": "Keychron C100 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x044b",
+      "name": "Keychron J5 TMR ANSI KNOB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0450",
+      "name": "Keychron T2 HE",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0454",
+      "name": "Keychron J2 TMR ANSI KNOB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x045a",
+      "name": "Keychron eX75 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x045b",
+      "name": "Keychron eX67 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x045c",
+      "name": "Keychron eX99 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x045d",
+      "name": "Keychron eX99 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x045e",
+      "name": "Keychron J3 TMR ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x045f",
+      "name": "Keychron J3 TMR ANSI Silent",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0460",
+      "name": "Keychron C75 TMR 8K JIS",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0464",
+      "name": "Keychron F4 HE 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0471",
+      "name": "Keychron Carbon 60 HE 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0472",
+      "name": "Keychron Carbon 68 HE 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0476",
+      "name": "Keychron F6 HE 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x047b",
+      "name": "Keychron C65 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x047c",
+      "name": "Keychron C6 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x047d",
+      "name": "Keychron Q17 HE Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x047e",
+      "name": "Keychron C75 HE ANSI WHITE",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0480",
+      "name": "Keychron EX75 HE Lite ANSE Red",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0481",
+      "name": "Keychron Carbon0 HE 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0484",
+      "name": "Keychron C75 HE 1K ANSI WHITE",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0485",
+      "name": "Keychron EX75 HE Lite ANSE Red",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0486",
+      "name": "Keychron Z2-60 HE 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x048a",
+      "name": "Keychron J8 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x048e",
+      "name": "Keychron K18 HE ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x048f",
+      "name": "Keychron Q17 HE ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0490",
+      "name": "Keychron Carbon 75 HE 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0494",
+      "name": "Keychron J5 HE 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0497",
+      "name": "Keychron K20 HE 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0498",
+      "name": "Keychron C100 HE 8K ISO",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x049b",
+      "name": "Keychron Carbon 87 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x049c",
+      "name": "Keychron Carbon 108 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x04a1",
+      "name": "Keychron J3 HE ANSI SILENT Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x04a2",
+      "name": "Keychron V1 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x04a5",
+      "name": "Keychron J3 HE ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x04a6",
+      "name": "Keychron J3 HE ANSI SILENT Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0511",
+      "name": "Lemokey L1 HE ISO",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0620",
+      "name": "Keychron M3 mini 4K",
+      "brand": "Keychron",
+      "kind": "mouse",
+      "protocol": "wdbm:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0621",
+      "name": "Keychron M4 4K",
+      "brand": "Keychron",
+      "kind": "mouse",
+      "protocol": "wdbm:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0622",
+      "name": "Keychron M3 mini 4K",
+      "brand": "Keychron",
+      "kind": "mouse",
+      "protocol": "wdbm:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0624",
+      "name": "Keychron M6 4K",
+      "brand": "Keychron",
+      "kind": "mouse",
+      "protocol": "wdbm:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x07a0",
+      "name": "Keychron M3 4K",
+      "brand": "Keychron",
+      "kind": "mouse",
+      "protocol": "wdbm:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b00",
+      "name": "Keychron Q0 HE Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b01",
+      "name": "Keychron Q0 HE V2 Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b02",
+      "name": "Keychron Q0 HE V2 Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b10",
+      "name": "Keychron Q1 HE ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b11",
+      "name": "Keychron Q1 HE ISO Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b12",
+      "name": "Keychron Q1 HE JIS Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b13",
+      "name": "Keychron Q1 HE DAYZ",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b14",
+      "name": "Keychron Q1 HE ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b15",
+      "name": "Keychron Q1 HE ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b16",
+      "name": "Keychron Q1 HE ISO Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b20",
+      "name": "Keychron Q2 HE ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b30",
+      "name": "Keychron Q3 HE ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b31",
+      "name": "Keychron Q3 HE ISO Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b32",
+      "name": "Keychron Q3 HE JIS Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b33",
+      "name": "Keychron Q3 HE ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b40",
+      "name": "Keychron Q4 HE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b50",
+      "name": "Keychron Q5 HE ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b51",
+      "name": "Keychron Q5 HE ISO Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b52",
+      "name": "Keychron Q5 HE JIS Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b53",
+      "name": "Keychron Q5 HE V2 ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b60",
+      "name": "Keychron Q6 HE ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b61",
+      "name": "Keychron Q6 HE ISO Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b62",
+      "name": "Keychron Q6 HE JIS Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b63",
+      "name": "Keychron Q6 HE Version 2 ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b64",
+      "name": "Keychron Q6 HE Version 2 ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b65",
+      "name": "Keychron Q6 HE ISO Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0b66",
+      "name": "Keychron Q6 HE Version 3 ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0ba0",
+      "name": "Keychron Q10 HE ANSI knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0bb0",
+      "name": "Keychron Q11 HE ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0bc0",
+      "name": "Keychron Q12 HE ANSI Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0bc1",
+      "name": "Keychron Q12 HE ISO Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e20",
+      "name": "Keychron K2 HE ANSI RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e21",
+      "name": "Keychron K2 HE ISO RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e22",
+      "name": "Keychron K2 HE JIS RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e23",
+      "name": "Keychron K2 HE BR RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e24",
+      "name": "Keychron K2 HE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e25",
+      "name": "Keychron K2 HE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e26",
+      "name": "Keychron K2 HE V2 ISO",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e27",
+      "name": "Keychron K2 HE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e2a",
+      "name": "Keychron K2 HE V3 ISO",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e30",
+      "name": "Keychron K3 HE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e31",
+      "name": "Keychron K3 HE ISO",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e32",
+      "name": "Keychron K3 HE JIS RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e35",
+      "name": "Keychron K3 HE JIS RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e40",
+      "name": "Keychron K4 HE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e41",
+      "name": "Keychron K4 HE ISO",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e42",
+      "name": "Keychron K4 HE JIS",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e43",
+      "name": "Keychron K4 HE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e44",
+      "name": "Keychron K4 HE ABNT2",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e45",
+      "name": "Keychron K4 HE ISO V2",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e60",
+      "name": "Keychron K6 HE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e61",
+      "name": "Keychron K6 HE ISO",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e80",
+      "name": "Keychron K8 HE",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e81",
+      "name": "Keychron K8 HE ISO",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e82",
+      "name": "Keychron K8 HE JIS",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e83",
+      "name": "Keychron K8 HE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e84",
+      "name": "Keychron K8 HE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e85",
+      "name": "Keychron K8 HE ISO",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0e86",
+      "name": "Keychron K8 HE ISO",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0ea0",
+      "name": "Keychron K10 HE ANSI RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0ea1",
+      "name": "Keychron K10 HE ISO RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0ea2",
+      "name": "Keychron K10 HE JIS",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0ea3",
+      "name": "Keychron K10 HE V2 ANSI RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0ea4",
+      "name": "Keychron K10 HE ISO RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0ea5",
+      "name": "Keychron K10 HE ABNT2",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0ea6",
+      "name": "Keychron K10 HE V2 ANSI RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0ea7",
+      "name": "Keychron K10 HE ANSI RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0ea8",
+      "name": "Keychron K10 HE ANSI RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0ea9",
+      "name": "Keychron K10 HE ISO RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x0ec0",
+      "name": "Keychron K12 HE ANSI RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1001",
+      "name": "Keychron Q18 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1004",
+      "name": "Keychron Q20 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1005",
+      "name": "Keychron Q19 HE 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1010",
+      "name": "Keychron Q1 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1011",
+      "name": "Keychron Q1 HE 8K ISO",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1012",
+      "name": "Keychron Q1 HE 8K JIS",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1013",
+      "name": "Keychron Q1 HE 8K ABNT2",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1014",
+      "name": "Keychron Q1 HE Marble 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1015",
+      "name": "Keychron Q1 SE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1016",
+      "name": "Keychron Q1 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1020",
+      "name": "Keychron Q2 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1023",
+      "name": "Keychron Q2 HE 8K ANSI V2",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1030",
+      "name": "Keychron Q3 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1031",
+      "name": "Keychron Q3 HE 8K ISO",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1032",
+      "name": "Keychron Q3 HE 8K JIS",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1033",
+      "name": "Keychron Q3 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1050",
+      "name": "Keychron Q5 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1053",
+      "name": "Keychron Q5 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1060",
+      "name": "Keychron Q6 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1061",
+      "name": "Keychron Q6 HE 8K ISO",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1062",
+      "name": "Keychron Q6 HE 8K JIS",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1063",
+      "name": "Keychron Q6 HE 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1064",
+      "name": "Keychron Q6 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x10f3",
+      "name": "Keychron Q16 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x10f4",
+      "name": "Keychron Q16 HE 8K ISO",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1234",
+      "name": "Keychron K2 HE ISO RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1260",
+      "name": "Keychron Q6 Ultra 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "wdbm:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1500",
+      "name": "Keychron C0 HE 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1532",
+      "name": "Keychron C3 HE 8K JIS",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1533",
+      "name": "Keychron C3 HE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1535",
+      "name": "Keychron C3 HE 8K JIS",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1536",
+      "name": "Keychron C3 HE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1540",
+      "name": "Keychron C4 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1541",
+      "name": "Keychron C4 HE 8K ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1710",
+      "name": "V1 HE 8K SE ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1711",
+      "name": "Keychron V1 HE 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1728",
+      "name": "Keychron J2 HE ANSI RGB",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1729",
+      "name": "Antec WH1 ANSI",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x172c",
+      "name": "K004 ISO Knob",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x172d",
+      "name": "Secret Gear \\u00d7 Keychron KX100 Magnetic",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1740",
+      "name": "Keychron V4 HE 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x17c0",
+      "name": "Keychron V12 HE 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x17f0",
+      "name": "Keychron V15 HE 8K",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0x1860",
+      "name": "Keychron V6 ULTRA HE ANSI ENCODER",
+      "brand": "Keychron",
+      "kind": "keyboard",
+      "protocol": "openmouse:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0xd032",
+      "name": "Keychron M3",
+      "brand": "Keychron",
+      "kind": "mouse",
+      "protocol": "wdbm:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0xd033",
+      "name": "Keychron M3",
+      "brand": "Keychron",
+      "kind": "mouse",
+      "protocol": "wdbm:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0xd035",
+      "name": "Keychron M1",
+      "brand": "Keychron",
+      "kind": "mouse",
+      "protocol": "wdbm:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0xd036",
+      "name": "Keychron M3 mini",
+      "brand": "Keychron",
+      "kind": "mouse",
+      "protocol": "wdbm:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0xd03b",
+      "name": "Keychron M2",
+      "brand": "Keychron",
+      "kind": "mouse",
+      "protocol": "wdbm:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0xd03d",
+      "name": "Keychron M2 mini",
+      "brand": "Keychron",
+      "kind": "mouse",
+      "protocol": "wdbm:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0xd03e",
+      "name": "Keychron M3 mini",
+      "brand": "Keychron",
+      "kind": "mouse",
+      "protocol": "wdbm:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0xd03f",
+      "name": "Keychron M6",
+      "brand": "Keychron",
+      "kind": "mouse",
+      "protocol": "wdbm:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3434",
+      "pid": "0xd044",
+      "name": "Keychron M7",
+      "brand": "Keychron",
+      "kind": "mouse",
+      "protocol": "wdbm:keychron",
+      "capabilities": []
+    },
+    {
+      "vid": "0x17ef",
+      "pid": "0xa07d",
+      "name": "Lenovo Wireless VoIP Headset",
+      "brand": "Lenovo",
+      "kind": "headset",
+      "protocol": "headsetcontrol:lenovo_wireless_voip",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0a1f",
+      "name": "Logitech G930",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_g930",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0a5b",
+      "name": "Logitech G633/G635/G733/G933/G935",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_g633_g933_935",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0a5c",
+      "name": "Logitech G633/G635/G733/G933/G935",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_g633_g933_935",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0a6d",
+      "name": "Logitech G431/G432/G433",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_g432",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0a89",
+      "name": "Logitech G633/G635/G733/G933/G935",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_g633_g933_935",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0a9b",
+      "name": "Logitech G431/G432/G433",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_g432",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0a9c",
+      "name": "Logitech G431/G432/G433",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_g432",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0aaa",
+      "name": "Logitech G PRO Series",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_gpro",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0aad",
+      "name": "Logitech Zone Wired/Zone 750",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_zone_wired",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0ab5",
+      "name": "Logitech G633/G635/G733/G933/G935",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_g633_g933_935",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0aba",
+      "name": "Logitech G PRO Series",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_gpro",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0ade",
+      "name": "Logitech Zone Wired/Zone 750",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_zone_wired",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0afb",
+      "name": "Logitech G PRO Series",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_gpro",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0afc",
+      "name": "Logitech G PRO Series",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_gpro",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0afe",
+      "name": "Logitech G633/G635/G733/G933/G935",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_g633_g933_935",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0b18",
+      "name": "Logitech G522 LIGHTSPEED",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_g522_lightspeed",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0b1f",
+      "name": "Logitech G633/G635/G733/G933/G935",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_g633_g933_935",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0b2e",
+      "name": "Logitech ASTRO A20 X",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_astro_a20x",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x0b35",
+      "name": "Logitech ASTRO A20 X",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_astro_a20x",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x400e",
+      "name": "K400",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x4024",
+      "name": "K400",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x404d",
+      "name": "K400 Plus",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x407c",
+      "name": "G915",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x408a",
+      "name": "MX Keys",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x40a2",
+      "name": "G715",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x40af",
+      "name": "PRO X 60",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x40b0",
+      "name": "PRO X TKL",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x40b4",
+      "name": "G515 LIGHTSPEED TKL",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x40b5",
+      "name": "G915 X LIGHTSPEED",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x40b6",
+      "name": "G915 X LIGHTSPEED TKL",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0x40b9",
+      "name": "G517 LIGHTSPEED TKL",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xb354",
+      "name": "G915",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xb35b",
+      "name": "MX Keys",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xb368",
+      "name": "G715",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xb37b",
+      "name": "PRO X 60",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xb382",
+      "name": "PRO X TKL",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xb389",
+      "name": "G515 LIGHTSPEED TKL",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xb38a",
+      "name": "G915 X LIGHTSPEED",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xb38b",
+      "name": "G915 X LIGHTSPEED TKL",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xb390",
+      "name": "G517 LIGHTSPEED TKL",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc07d",
+      "name": "G502 (all variants)",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc07e",
+      "name": "G402 Hyperion Fury",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc07f",
+      "name": "G302 Daedalus Prime",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc080",
+      "name": "G303 Daedalus Apex",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc081",
+      "name": "G900 Chaos Spectrum",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc082",
+      "name": "G403 Wireless",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc083",
+      "name": "G403",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc084",
+      "name": "G203 PRODIGY",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc085",
+      "name": "G Pro (2017)",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc086",
+      "name": "G903 Lightspeed",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc087",
+      "name": "G703 (wired)",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc088",
+      "name": "G Pro Wireless",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc089",
+      "name": "G102 LIGHTSYNC",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc08b",
+      "name": "G502 HERO",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc08c",
+      "name": "G Pro Hero",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc08d",
+      "name": "G502 Lightspeed",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc08e",
+      "name": "MX518 (Legendary)",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc08f",
+      "name": "G403 HERO",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc090",
+      "name": "G703 HERO",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc091",
+      "name": "G903 HERO",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc092",
+      "name": "G203 LIGHTSYNC",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc094",
+      "name": "G Pro X Superlight",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc095",
+      "name": "G502 X PLUS",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc096",
+      "name": "G705",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc097",
+      "name": "G303 Shroud Edition",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc098",
+      "name": "G502 X LIGHTSPEED",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc099",
+      "name": "G502 X",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc09a",
+      "name": "G PRO 2 LIGHTSPEED",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc09b",
+      "name": "PRO X SUPERLIGHT 2",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc0a0",
+      "name": "PRO X SUPERLIGHT 2 DEX",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc332",
+      "name": "G502 Proteus Spectrum",
+      "brand": "Logitech",
+      "kind": "mouse",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc33e",
+      "name": "G915",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc347",
+      "name": "G715",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc348",
+      "name": "G713",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc351",
+      "name": "PRO X 60",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc352",
+      "name": "PRO X TKL",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc355",
+      "name": "G515 LIGHTSPEED TKL",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc356",
+      "name": "G915 X LIGHTSPEED",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc357",
+      "name": "G915 X LIGHTSPEED TKL",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc358",
+      "name": "G515 TKL",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc359",
+      "name": "G915 X",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc35a",
+      "name": "G517 LIGHTSPEED TKL",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc35b",
+      "name": "PRO X TKL RAPID",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc361",
+      "name": "G316 X",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc363",
+      "name": "G515 RAPID TKL",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc366",
+      "name": "G316",
+      "brand": "Logitech",
+      "kind": "keyboard",
+      "protocol": "openmouse:logitech",
+      "capabilities": []
+    },
+    {
+      "vid": "0x9886",
+      "pid": "0x002c",
+      "name": "Logitech ASTRO A50 Gen 4",
+      "brand": "Logitech",
+      "kind": "headset",
+      "protocol": "headsetcontrol:logitech_astro_a50_gen4",
+      "capabilities": []
+    },
+    {
+      "vid": "0x291d",
+      "pid": "0x385d",
+      "name": "MCHOSE V9 Pro Wireless",
+      "brand": "MCHOSE",
+      "kind": "headset",
+      "protocol": "headsetcontrol:mchose_v9_pro",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3837",
+      "pid": "0x6045",
+      "name": "MCHOSE X9 Wireless",
+      "brand": "MCHOSE",
+      "kind": "headset",
+      "protocol": "headsetcontrol:mchose_x9",
+      "capabilities": []
+    },
+    {
+      "vid": "0x35d8",
+      "pid": "0x0133",
+      "name": "Moondrop GM01 Pro",
+      "brand": "Moondrop",
+      "kind": "headset",
+      "protocol": "headsetcontrol:moondrop_gm01_pro",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0bda",
+      "pid": "0xffe0",
+      "name": "Motospeed X6 8K receiver",
+      "brand": "Motospeed",
+      "kind": "mouse",
+      "protocol": "openmouse:motospeed",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0bda",
+      "pid": "0xfff1",
+      "name": "Motospeed X6",
+      "brand": "Motospeed",
+      "kind": "mouse",
+      "protocol": "openmouse:motospeed",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0db0",
+      "pid": "0x0d3b",
+      "name": "MSI Clutch GM31 Lightweight Wireless",
+      "brand": "MSI",
+      "kind": "mouse",
+      "protocol": "wdbm:msi",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0db0",
+      "pid": "0x0d3c",
+      "name": "MSI Clutch GM31 Lightweight Wireless",
+      "brand": "MSI",
+      "kind": "mouse",
+      "protocol": "wdbm:msi",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0db0",
+      "pid": "0x0d4b",
+      "name": "MSI Clutch GM41 Lightweight Wireless",
+      "brand": "MSI",
+      "kind": "mouse",
+      "protocol": "wdbm:msi",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0db0",
+      "pid": "0x0d4c",
+      "name": "MSI Clutch GM41 Lightweight Wireless",
+      "brand": "MSI",
+      "kind": "mouse",
+      "protocol": "wdbm:msi",
+      "capabilities": []
+    },
+    {
+      "vid": "0x0db0",
+      "pid": "0x9e22",
+      "name": "MSI VERSA 300 ELITE WIRELESS",
+      "brand": "MSI",
+      "kind": "mouse",
+      "protocol": "wdbm:msi",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x0746",
+      "name": "Pathfinder V1 receiver",
+      "brand": "Orbital",
+      "kind": "mouse",
+      "protocol": "openmouse:orbital",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x0747",
+      "name": "Pathfinder V1",
+      "brand": "Orbital",
+      "kind": "mouse",
+      "protocol": "openmouse:orbital",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x080b",
+      "name": "Ghost / Pathfinder V2 receiver",
+      "brand": "Orbital",
+      "kind": "mouse",
+      "protocol": "openmouse:orbital",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x080c",
+      "name": "Ghost / Pathfinder V2",
+      "brand": "Orbital",
+      "kind": "mouse",
+      "protocol": "openmouse:orbital",
+      "capabilities": []
+    },
+    {
+      "vid": "0x047f",
+      "pid": "0x02e6",
+      "name": "Poly Voyager Focus 2 (BT700)",
+      "brand": "Poly",
+      "kind": "headset",
+      "protocol": "headsetcontrol:plantronics_bt700",
+      "capabilities": []
+    },
+    {
+      "vid": "0x047f",
+      "pid": "0x02ee",
+      "name": "Plantronics Voyager 8200 UC (BT600)",
+      "brand": "Poly",
+      "kind": "headset",
+      "protocol": "headsetcontrol:plantronics_bt600",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3710",
+      "pid": "0x3401",
+      "name": "Pulsar Xlite v4",
+      "brand": "Pulsar",
+      "kind": "mouse",
+      "protocol": "wdbm:pulsar",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3710",
+      "pid": "0x3402",
+      "name": "Pulsar X2 V3",
+      "brand": "Pulsar",
+      "kind": "mouse",
+      "protocol": "wdbm:pulsar",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3710",
+      "pid": "0x3406",
+      "name": "Pulsar X2 V3 eS",
+      "brand": "Pulsar",
+      "kind": "mouse",
+      "protocol": "wdbm:pulsar",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3710",
+      "pid": "0x3409",
+      "name": "Pulsar X3",
+      "brand": "Pulsar",
+      "kind": "mouse",
+      "protocol": "wdbm:pulsar",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3710",
+      "pid": "0x5404",
+      "name": "Pulsar Feinmann FO1",
+      "brand": "Pulsar",
+      "kind": "mouse",
+      "protocol": "wdbm:pulsar",
+      "capabilities": []
+    },
+    {
+      "vid": "0x3654",
+      "pid": "0x4a55",
+      "name": "QCY H3 Pro",
+      "brand": "QCY",
+      "kind": "other",
+      "protocol": "wdbm:hid_battery_class",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1200",
+      "name": "Rapoo VT9 Air",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1215",
+      "name": "Rapoo VT3 Pro",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1233",
+      "name": "Rapoo VT1 Pro Max",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1410",
+      "name": "Rapoo VT0",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1411",
+      "name": "Rapoo VT3S",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1412",
+      "name": "Rapoo VT3",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1413",
+      "name": "Rapoo VT7",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1414",
+      "name": "Rapoo VT9 (Gen 2)",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1415",
+      "name": "Rapoo VT1",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1416",
+      "name": "Rapoo VT7 Max",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1417",
+      "name": "Rapoo VT3 Max (Gen 2)",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1418",
+      "name": "Rapoo VT9 Max",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1420",
+      "name": "Rapoo VT0 Max",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1421",
+      "name": "Rapoo VT3S Max",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1422",
+      "name": "Rapoo VT2",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1423",
+      "name": "Rapoo VT2 Max",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1444",
+      "name": "Rapoo VT1 Max",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x185a",
+      "name": "Rapoo VT9 PRO",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x1b06",
+      "name": "Rapoo VT3 Max V2",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x4415",
+      "name": "Rapoo VT3 Pro",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x4433",
+      "name": "Rapoo VT1 Pro Max",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x4610",
+      "name": "Rapoo VT0",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x4611",
+      "name": "Rapoo VT3S",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x4612",
+      "name": "Rapoo VT3",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x4613",
+      "name": "Rapoo VT7",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x4614",
+      "name": "Rapoo VT9 (Gen 2)",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x4615",
+      "name": "Rapoo VT1",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x4616",
+      "name": "Rapoo VT7 Max",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x4617",
+      "name": "Rapoo VT3 Max (Gen 2)",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x4618",
+      "name": "Rapoo VT9 Max",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x4620",
+      "name": "Rapoo VT0 Max",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x4621",
+      "name": "Rapoo VT3S Max",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x4622",
+      "name": "Rapoo VT2",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x4623",
+      "name": "Rapoo VT2 Max",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x4644",
+      "name": "Rapoo VT1 Max",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x24ae",
+      "pid": "0x4b06",
+      "name": "Rapoo VT3 Max V2",
+      "brand": "Rapoo",
+      "kind": "mouse",
+      "protocol": "wdbm:rapoo",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x2328",
+      "name": "Blade 1",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x2329",
+      "name": "ML01",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x232a",
+      "name": "RAWM receiver",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x232b",
+      "name": "RAWM 8K receiver",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x232c",
+      "name": "MH01",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x232d",
+      "name": "SL01",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x232e",
+      "name": "SH01",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x232f",
+      "name": "SH01",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x2330",
+      "name": "SH01 Pro",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x2331",
+      "name": "MH01 Pro",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x2332",
+      "name": "SH01 Pro",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x2333",
+      "name": "ES21",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x2334",
+      "name": "ES21 Pro",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x2335",
+      "name": "RAWM 8K receiver",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x2336",
+      "name": "DH8 receiver",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x2337",
+      "name": "ES21M",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x2338",
+      "name": "ER21 Pro",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1915",
+      "pid": "0x2339",
+      "name": "ER21M",
+      "brand": "RAWM",
+      "kind": "mouse",
+      "protocol": "openmouse:rawm",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x00a8",
+      "name": "Razer Naga V2 Pro",
+      "brand": "Razer",
+      "kind": "other",
+      "protocol": "wdbm:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x00df",
+      "name": "Razer Viper V3 Pro SE",
+      "brand": "Razer",
+      "kind": "mouse",
+      "protocol": "wdbm:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0226",
+      "name": "Huntsman Elite",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0227",
+      "name": "Huntsman",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0228",
+      "name": "BlackWidow Elite",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x022a",
+      "name": "Cynosa Chroma",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0235",
+      "name": "BlackWidow Lite",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0237",
+      "name": "BlackWidow Essential",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x023f",
+      "name": "Cynosa Lite",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0241",
+      "name": "BlackWidow 2019",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0243",
+      "name": "Huntsman Tournament Edition",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x024e",
+      "name": "BlackWidow V3",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0257",
+      "name": "Huntsman Mini",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x025a",
+      "name": "BlackWidow V3 Pro (wired)",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x025c",
+      "name": "BlackWidow V3 Pro (wireless)",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x025d",
+      "name": "Ornata V2",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x025e",
+      "name": "Cynosa V2",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0266",
+      "name": "Huntsman V2 Analog",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x026b",
+      "name": "Huntsman V2 Tenkeyless",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x026c",
+      "name": "Huntsman V2",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0282",
+      "name": "Huntsman Mini Analog",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0287",
+      "name": "BlackWidow V4",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x028d",
+      "name": "BlackWidow V4 Pro",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x028f",
+      "name": "Ornata V3 (alt)",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0290",
+      "name": "DeathStalker V2 Pro (wireless)",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0292",
+      "name": "DeathStalker V2 Pro (wired)",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0293",
+      "name": "BlackWidow V4 X",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0294",
+      "name": "Ornata V3 X",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0295",
+      "name": "DeathStalker V2",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0298",
+      "name": "DeathStalker V2 Pro TKL (wired)",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x02a1",
+      "name": "Ornata V3",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x02a2",
+      "name": "Ornata V3 X (alt)",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x02a3",
+      "name": "Ornata V3 Tenkeyless",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x02a6",
+      "name": "Huntsman V3 Pro",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x02a7",
+      "name": "Huntsman V3 Pro Tenkeyless",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x02b0",
+      "name": "Huntsman V3 Pro Mini",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x02b9",
+      "name": "BlackWidow V4 Mini HyperSpeed (wired)",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x02ba",
+      "name": "BlackWidow V4 Mini HyperSpeed (wireless)",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x02cf",
+      "name": "Huntsman V3 Pro 8KHz",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x02d7",
+      "name": "BlackWidow V4 TKL HyperSpeed (wired)",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x051c",
+      "name": "Razer Nari",
+      "brand": "Razer",
+      "kind": "headset",
+      "protocol": "wdbm:razer_headset",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0528",
+      "name": "Razer BlackShark V2 Pro (2020)",
+      "brand": "Razer",
+      "kind": "headset",
+      "protocol": "wdbm:razer_headset",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0536",
+      "name": "Razer Barracuda X (2021)",
+      "brand": "Razer",
+      "kind": "headset",
+      "protocol": "wdbm:razer_headset",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1532",
+      "pid": "0x0a24",
+      "name": "BlackWidow V3 TK",
+      "brand": "Razer",
+      "kind": "keyboard",
+      "protocol": "openmouse:razer",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1e7d",
+      "pid": "0x3a34",
+      "name": "ROCCAT Elo 7.1 USB",
+      "brand": "ROCCAT",
+      "kind": "headset",
+      "protocol": "headsetcontrol:roccat_elo_7_1_usb",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1e7d",
+      "pid": "0x3a37",
+      "name": "ROCCAT Elo 7.1 Air",
+      "brand": "ROCCAT",
+      "kind": "headset",
+      "protocol": "headsetcontrol:roccat_elo_7_1_air",
+      "capabilities": []
+    },
+    {
+      "vid": "0x260d",
+      "pid": "0x1125",
+      "name": "Sharkoon Skiller SGM50W",
+      "brand": "Sharkoon",
+      "kind": "other",
+      "protocol": "wdbm:dareu",
+      "capabilities": []
+    },
+    {
+      "vid": "0x054c",
+      "pid": "0x0ec2",
+      "name": "Sony INZONE Buds",
+      "brand": "Sony",
+      "kind": "headset",
+      "protocol": "headsetcontrol:sony_inzone_buds",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1252",
+      "name": "SteelSeries Arctis (7/Pro)",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_7",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1260",
+      "name": "SteelSeries Arctis (7/Pro)",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_7",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1280",
+      "name": "SteelSeries Arctis (7/Pro)",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_7",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x12b3",
+      "name": "SteelSeries Arctis (1/7X/7P) Wireless",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_1",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x12b6",
+      "name": "SteelSeries Arctis (1/7X/7P) Wireless",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_1",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x12c4",
+      "name": "SteelSeries Arctis 9",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_9",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x12d5",
+      "name": "SteelSeries Arctis (1/7X/7P) Wireless",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_1",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x12d7",
+      "name": "SteelSeries Arctis (1/7X/7P) Wireless",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_1",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x12e5",
+      "name": "SteelSeries Arctis Nova Pro Wireless",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_pro_wireless",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x12ec",
+      "name": "SteelSeries Arctis Nova 3",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_3",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1628",
+      "name": "Apex Pro TKL (2023)",
+      "brand": "SteelSeries",
+      "kind": "keyboard",
+      "protocol": "openmouse:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1630",
+      "name": "Apex Pro TKL Wireless (2023)",
+      "brand": "SteelSeries",
+      "kind": "keyboard",
+      "protocol": "openmouse:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1632",
+      "name": "Apex Pro TKL Wireless (2023, USB)",
+      "brand": "SteelSeries",
+      "kind": "keyboard",
+      "protocol": "openmouse:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1642",
+      "name": "Apex Pro TKL Gen 3",
+      "brand": "SteelSeries",
+      "kind": "keyboard",
+      "protocol": "openmouse:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x183a",
+      "name": "SteelSeries Aerox 3 Wireless",
+      "brand": "SteelSeries",
+      "kind": "mouse",
+      "protocol": "wdbm:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1842",
+      "name": "SteelSeries Prime Wireless",
+      "brand": "SteelSeries",
+      "kind": "other",
+      "protocol": "wdbm:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1848",
+      "name": "SteelSeries Prime Mini Wireless",
+      "brand": "SteelSeries",
+      "kind": "other",
+      "protocol": "wdbm:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x184a",
+      "name": "SteelSeries Prime Mini Wireless",
+      "brand": "SteelSeries",
+      "kind": "other",
+      "protocol": "wdbm:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1852",
+      "name": "SteelSeries Aerox 5 Wireless",
+      "brand": "SteelSeries",
+      "kind": "mouse",
+      "protocol": "wdbm:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1854",
+      "name": "SteelSeries Aerox 5 Wireless",
+      "brand": "SteelSeries",
+      "kind": "mouse",
+      "protocol": "wdbm:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x185a",
+      "name": "SteelSeries Aerox 9 Wireless",
+      "brand": "SteelSeries",
+      "kind": "mouse",
+      "protocol": "wdbm:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x185c",
+      "name": "SteelSeries Aerox 5 Wireless Destiny 2 Lightfall Edition",
+      "brand": "SteelSeries",
+      "kind": "mouse",
+      "protocol": "wdbm:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x185e",
+      "name": "SteelSeries Aerox 5 Wireless Destiny 2 Lightfall Edition",
+      "brand": "SteelSeries",
+      "kind": "mouse",
+      "protocol": "wdbm:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1860",
+      "name": "SteelSeries Aerox 5 Wireless Diablo IV Edition",
+      "brand": "SteelSeries",
+      "kind": "mouse",
+      "protocol": "wdbm:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1878",
+      "name": "SteelSeries Aerox 3 Wireless CS2 Dragon Lore Edition",
+      "brand": "SteelSeries",
+      "kind": "mouse",
+      "protocol": "wdbm:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x187a",
+      "name": "SteelSeries Aerox 3 Wireless CS2 Dragon Lore Edition",
+      "brand": "SteelSeries",
+      "kind": "mouse",
+      "protocol": "wdbm:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1890",
+      "name": "SteelSeries Aerox 3 Wireless Gen 2",
+      "brand": "SteelSeries",
+      "kind": "mouse",
+      "protocol": "wdbm:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x1892",
+      "name": "SteelSeries Aerox 3 Wireless Gen 2",
+      "brand": "SteelSeries",
+      "kind": "mouse",
+      "protocol": "wdbm:steelseries",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x2206",
+      "name": "SteelSeries Arctis Nova 7",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_7",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x220a",
+      "name": "SteelSeries Arctis Nova 7P",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_7p",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x220e",
+      "name": "SteelSeries Arctis 7+",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_7_plus",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x2212",
+      "name": "SteelSeries Arctis 7+",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_7_plus",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x2216",
+      "name": "SteelSeries Arctis 7+",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_7_plus",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x2236",
+      "name": "SteelSeries Arctis 7+",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_7_plus",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x223a",
+      "name": "SteelSeries Arctis Nova 7",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_7",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x2253",
+      "name": "SteelSeries Arctis Nova (5/5X)",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_5",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x2258",
+      "name": "SteelSeries Arctis Nova 7",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_7",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x2269",
+      "name": "SteelSeries Arctis Nova 3P Wireless",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_3p_wireless",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x226d",
+      "name": "SteelSeries Arctis Nova 3P Wireless",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_3p_wireless",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x227a",
+      "name": "SteelSeries Arctis Nova 7",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_7",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x227e",
+      "name": "SteelSeries Arctis Nova 7",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_7",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x2290",
+      "name": "SteelSeries Arctis Nova Pro Omni",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_pro_omni",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x2298",
+      "name": "SteelSeries Arctis Nova 7P",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_7p",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x229e",
+      "name": "SteelSeries Arctis Nova 7",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_7",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x22a1",
+      "name": "SteelSeries Arctis Nova 7",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_7",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x22a4",
+      "name": "SteelSeries Arctis Nova 7",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_7",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x22a5",
+      "name": "SteelSeries Arctis Nova 7",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_7",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x22a7",
+      "name": "SteelSeries Arctis Nova 7P",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_7p",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x22a9",
+      "name": "SteelSeries Arctis Nova 7",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_7",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x22ad",
+      "name": "SteelSeries Arctis Nova 7",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_nova_7",
+      "capabilities": []
+    },
+    {
+      "vid": "0x1038",
+      "pid": "0x230a",
+      "name": "SteelSeries Arctis GameBuds",
+      "brand": "SteelSeries",
+      "kind": "headset",
+      "protocol": "headsetcontrol:steelseries_arctis_gamebuds",
+      "capabilities": []
+    },
+    {
+      "vid": "0x36a7",
+      "pid": "0xa856",
+      "name": "WLMouse Beast X V2",
+      "brand": "WLMouse",
+      "kind": "mouse",
+      "protocol": "wdbm:wlmouse",
+      "capabilities": []
+    },
+    {
+      "vid": "0x36a7",
+      "pid": "0xa860",
+      "name": "WLMouse Beast G",
+      "brand": "WLMouse",
+      "kind": "mouse",
+      "protocol": "wdbm:wlmouse",
+      "capabilities": []
+    },
+    {
+      "vid": "0x36a7",
+      "pid": "0xa861",
+      "name": "WLMouse Beast G",
+      "brand": "WLMouse",
+      "kind": "mouse",
+      "protocol": "wdbm:wlmouse",
+      "capabilities": []
+    },
+    {
+      "vid": "0x36a7",
+      "pid": "0xa866",
+      "name": "WLMouse mouse",
+      "brand": "WLMouse",
+      "kind": "mouse",
+      "protocol": "wdbm:wlmouse",
+      "capabilities": []
+    },
+    {
+      "vid": "0x36a7",
+      "pid": "0xa867",
+      "name": "WLMouse mouse",
+      "brand": "WLMouse",
+      "kind": "mouse",
+      "protocol": "wdbm:wlmouse",
+      "capabilities": []
+    },
+    {
+      "vid": "0x36a7",
+      "pid": "0xa868",
+      "name": "WLMouse Beast X Mini Pro",
+      "brand": "WLMouse",
+      "kind": "mouse",
+      "protocol": "wdbm:wlmouse",
+      "capabilities": []
+    },
+    {
+      "vid": "0x36a7",
+      "pid": "0xa869",
+      "name": "WLMouse Beast X Mini Pro",
+      "brand": "WLMouse",
+      "kind": "mouse",
+      "protocol": "wdbm:wlmouse",
+      "capabilities": []
+    },
+    {
+      "vid": "0x36a7",
+      "pid": "0xa870",
+      "name": "WLMouse Beast X Pro",
+      "brand": "WLMouse",
+      "kind": "mouse",
+      "protocol": "wdbm:wlmouse",
+      "capabilities": []
+    },
+    {
+      "vid": "0x36a7",
+      "pid": "0xa871",
+      "name": "WLMouse Beast X Pro",
+      "brand": "WLMouse",
+      "kind": "mouse",
+      "protocol": "wdbm:wlmouse",
+      "capabilities": []
+    },
+    {
+      "vid": "0x36a7",
+      "pid": "0xa878",
+      "name": "WLMouse Sword X 8K",
+      "brand": "WLMouse",
+      "kind": "mouse",
+      "protocol": "wdbm:wlmouse",
+      "capabilities": []
+    },
+    {
+      "vid": "0x36a7",
+      "pid": "0xa879",
+      "name": "WLMouse Sword X 8K",
+      "brand": "WLMouse",
+      "kind": "mouse",
+      "protocol": "wdbm:wlmouse",
+      "capabilities": []
+    },
+    {
+      "vid": "0x36a7",
+      "pid": "0xa880",
+      "name": "WLMouse Beast MAX",
+      "brand": "WLMouse",
+      "kind": "mouse",
+      "protocol": "wdbm:wlmouse",
+      "capabilities": []
+    },
+    {
+      "vid": "0x36a7",
+      "pid": "0xa882",
+      "name": "WLMouse mouse",
+      "brand": "WLMouse",
+      "kind": "mouse",
+      "protocol": "wdbm:wlmouse",
+      "capabilities": []
+    },
+    {
+      "vid": "0x36a7",
+      "pid": "0xa883",
+      "name": "WLMouse Beast X 8K",
+      "brand": "WLMouse",
+      "kind": "mouse",
+      "protocol": "wdbm:wlmouse",
+      "capabilities": []
+    },
+    {
+      "vid": "0x36a7",
+      "pid": "0xa884",
+      "name": "WLMouse Beast X 8K",
+      "brand": "WLMouse",
+      "kind": "mouse",
+      "protocol": "wdbm:wlmouse",
+      "capabilities": []
+    },
+    {
+      "vid": "0x36a7",
+      "pid": "0xa885",
+      "name": "WLMouse Beast X Mini",
+      "brand": "WLMouse",
+      "kind": "mouse",
+      "protocol": "wdbm:wlmouse",
+      "capabilities": []
+    },
+    {
+      "vid": "0x36a7",
+      "pid": "0xa886",
+      "name": "WLMouse Beast X Mini",
+      "brand": "WLMouse",
+      "kind": "mouse",
+      "protocol": "wdbm:wlmouse",
+      "capabilities": []
+    },
+    {
+      "vid": "0x2717",
+      "pid": "0x5009",
+      "name": "Mi Gaming Mouse",
+      "brand": "Xiaomi",
+      "kind": "mouse",
+      "protocol": "openmouse:xiaomi",
+      "capabilities": []
+    },
+    {
+      "vid": "0x2717",
+      "pid": "0x500b",
+      "name": "Mi Gaming Mouse",
+      "brand": "Xiaomi",
+      "kind": "mouse",
+      "protocol": "openmouse:xiaomi",
+      "capabilities": []
+    },
+    {
+      "vid": "0x054c",
+      "pid": "0x05c4",
+      "name": "Sony DualShock 4 (CUH-ZCT1x)",
+      "brand": "Sony",
+      "kind": "controller",
+      "protocol": "dualshock4_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS",
+        "CAP_RUMBLE",
+        "CAP_LIGHTBAR",
+        "CAP_GYRO",
+        "CAP_TOUCHPAD"
+      ]
+    },
+    {
+      "vid": "0x054c",
+      "pid": "0x09cc",
+      "name": "Sony DualShock 4 (CUH-ZCT2x)",
+      "brand": "Sony",
+      "kind": "controller",
+      "protocol": "dualshock4_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_CHARGING_STATUS",
+        "CAP_RUMBLE",
+        "CAP_LIGHTBAR",
+        "CAP_GYRO",
+        "CAP_TOUCHPAD"
+      ]
+    },
+    {
+      "vid": "0x054c",
+      "pid": "0x0ba0",
+      "name": "Sony DualShock 4 USB Wireless Adapter",
+      "brand": "Sony",
+      "kind": "controller",
+      "protocol": "dualshock4_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_LIGHTBAR",
+        "CAP_GYRO",
+        "CAP_TOUCHPAD"
+      ]
+    },
+    {
+      "vid": "0x045e",
+      "pid": "0x028e",
+      "name": "Xbox 360 / Third-Party XInput Controller (Manba One Heuristic)",
+      "brand": "Microsoft / OEM",
+      "kind": "controller",
+      "protocol": "xinput",
+      "capabilities": [
+        "CAP_RUMBLE",
+        "CAP_CLONE_HEURISTIC_MANBA_ONE"
+      ]
+    },
+    {
+      "vid": "0x045e",
+      "pid": "0x0719",
+      "name": "Xbox 360 Wireless Receiver",
+      "brand": "Microsoft",
+      "kind": "controller",
+      "protocol": "xinput",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE"
+      ]
+    },
+    {
+      "vid": "0x045e",
+      "pid": "0x02dd",
+      "name": "Xbox One Controller",
+      "brand": "Microsoft",
+      "kind": "controller",
+      "protocol": "xbox_gip",
+      "capabilities": [
+        "CAP_RUMBLE",
+        "CAP_IMPULSE_TRIGGERS"
+      ]
+    },
+    {
+      "vid": "0x045e",
+      "pid": "0x02e3",
+      "name": "Xbox Elite Wireless Controller Series 1",
+      "brand": "Microsoft",
+      "kind": "controller",
+      "protocol": "xbox_gip",
+      "capabilities": [
+        "CAP_RUMBLE",
+        "CAP_IMPULSE_TRIGGERS",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x045e",
+      "pid": "0x02ea",
+      "name": "Xbox One S Controller (USB)",
+      "brand": "Microsoft",
+      "kind": "controller",
+      "protocol": "xbox_gip",
+      "capabilities": [
+        "CAP_RUMBLE",
+        "CAP_IMPULSE_TRIGGERS"
+      ]
+    },
+    {
+      "vid": "0x045e",
+      "pid": "0x02fd",
+      "name": "Xbox One S Controller (Bluetooth)",
+      "brand": "Microsoft",
+      "kind": "controller",
+      "protocol": "xbox_ble",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_IMPULSE_TRIGGERS"
+      ]
+    },
+    {
+      "vid": "0x045e",
+      "pid": "0x0b20",
+      "name": "Xbox One S Controller (BLE)",
+      "brand": "Microsoft",
+      "kind": "controller",
+      "protocol": "xbox_ble",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_IMPULSE_TRIGGERS"
+      ]
+    },
+    {
+      "vid": "0x045e",
+      "pid": "0x0b00",
+      "name": "Xbox Elite Wireless Controller Series 2",
+      "brand": "Microsoft",
+      "kind": "controller",
+      "protocol": "xbox_gip",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_IMPULSE_TRIGGERS",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x045e",
+      "pid": "0x0b05",
+      "name": "Xbox Elite Wireless Controller Series 2 (Bluetooth)",
+      "brand": "Microsoft",
+      "kind": "controller",
+      "protocol": "xbox_ble",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_IMPULSE_TRIGGERS",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x045e",
+      "pid": "0x0b22",
+      "name": "Xbox Elite Wireless Controller Series 2 (BLE)",
+      "brand": "Microsoft",
+      "kind": "controller",
+      "protocol": "xbox_ble",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_IMPULSE_TRIGGERS",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x045e",
+      "pid": "0x0b12",
+      "name": "Xbox Wireless Controller (Series X|S)",
+      "brand": "Microsoft",
+      "kind": "controller",
+      "protocol": "xbox_gip",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_IMPULSE_TRIGGERS"
+      ]
+    },
+    {
+      "vid": "0x045e",
+      "pid": "0x0b13",
+      "name": "Xbox Wireless Controller (Series X|S BLE)",
+      "brand": "Microsoft",
+      "kind": "controller",
+      "protocol": "xbox_ble",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_IMPULSE_TRIGGERS"
+      ]
+    },
+    {
+      "vid": "0x045e",
+      "pid": "0x0b0a",
+      "name": "Xbox Adaptive Controller",
+      "brand": "Microsoft",
+      "kind": "controller",
+      "protocol": "xbox_gip",
+      "capabilities": [
+        "CAP_BATTERY_STATUS"
+      ]
+    },
+    {
+      "vid": "0x057e",
+      "pid": "0x2006",
+      "name": "Nintendo Switch Joy-Con (L)",
+      "brand": "Nintendo",
+      "kind": "controller",
+      "protocol": "switch_pro_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_GYRO"
+      ]
+    },
+    {
+      "vid": "0x057e",
+      "pid": "0x2007",
+      "name": "Nintendo Switch Joy-Con (R)",
+      "brand": "Nintendo",
+      "kind": "controller",
+      "protocol": "switch_pro_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_GYRO"
+      ]
+    },
+    {
+      "vid": "0x057e",
+      "pid": "0x2069",
+      "name": "Nintendo Switch 2 Pro Controller",
+      "brand": "Nintendo",
+      "kind": "controller",
+      "protocol": "switch2_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_GYRO",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x3537",
+      "pid": "0x10b8",
+      "name": "GameSir G7 Pro 8K",
+      "brand": "GameSir",
+      "kind": "controller",
+      "protocol": "gamesir_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_GYRO",
+        "CAP_LIGHTBAR",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x3537",
+      "pid": "0x1053",
+      "name": "GameSir Cyclone 2",
+      "brand": "GameSir",
+      "kind": "controller",
+      "protocol": "gamesir_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_GYRO",
+        "CAP_LIGHTBAR",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x3537",
+      "pid": "0x103c",
+      "name": "GameSir Tarantula Pro 8K",
+      "brand": "GameSir",
+      "kind": "controller",
+      "protocol": "gamesir_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_GYRO",
+        "CAP_LIGHTBAR",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x3537",
+      "pid": "0x1010",
+      "name": "GameSir G7 SE",
+      "brand": "GameSir",
+      "kind": "controller",
+      "protocol": "gamesir_hid",
+      "capabilities": [
+        "CAP_RUMBLE",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x3537",
+      "pid": "0x1040",
+      "name": "GameSir Nova Lite",
+      "brand": "GameSir",
+      "kind": "controller",
+      "protocol": "gamesir_gcm",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE"
+      ]
+    },
+    {
+      "vid": "0x3537",
+      "pid": "0x100f",
+      "name": "GameSir Nova 2 Lite",
+      "brand": "GameSir",
+      "kind": "controller",
+      "protocol": "gamesir_gcm",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x2dc8",
+      "pid": "0x310b",
+      "name": "8BitDo Ultimate 2 Wireless",
+      "brand": "8BitDo",
+      "kind": "controller",
+      "protocol": "8bitdo_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_GYRO",
+        "CAP_LIGHTBAR",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x2dc8",
+      "pid": "0x6012",
+      "name": "8BitDo Ultimate 2 Wireless (DInput)",
+      "brand": "8BitDo",
+      "kind": "controller",
+      "protocol": "8bitdo_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_GYRO",
+        "CAP_LIGHTBAR",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x2dc8",
+      "pid": "0x310a",
+      "name": "8BitDo Ultimate 2C Wireless",
+      "brand": "8BitDo",
+      "kind": "controller",
+      "protocol": "8bitdo_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE"
+      ]
+    },
+    {
+      "vid": "0x2dc8",
+      "pid": "0x3106",
+      "name": "8BitDo Ultimate 2.4G Wireless",
+      "brand": "8BitDo",
+      "kind": "controller",
+      "protocol": "8bitdo_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x2dc8",
+      "pid": "0x6003",
+      "name": "8BitDo Pro 2 (USB)",
+      "brand": "8BitDo",
+      "kind": "controller",
+      "protocol": "8bitdo_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_GYRO",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x2dc8",
+      "pid": "0x6006",
+      "name": "8BitDo Pro 2 (Bluetooth)",
+      "brand": "8BitDo",
+      "kind": "controller",
+      "protocol": "8bitdo_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_GYRO",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x2dc8",
+      "pid": "0x6009",
+      "name": "8BitDo Pro 3",
+      "brand": "8BitDo",
+      "kind": "controller",
+      "protocol": "8bitdo_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_GYRO",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x04b4",
+      "pid": "0x2412",
+      "name": "Flydigi Vader / Apex Series (V1 HID)",
+      "brand": "Flydigi",
+      "kind": "controller",
+      "protocol": "flydigi_hid",
+      "capabilities": [
+        "CAP_RUMBLE",
+        "CAP_GYRO",
+        "CAP_LIGHTBAR",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x37d7",
+      "pid": "0x2501",
+      "name": "Flydigi Vader 5 / Apex 5 Pro",
+      "brand": "Flydigi",
+      "kind": "controller",
+      "protocol": "flydigi_v2_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_GYRO",
+        "CAP_LIGHTBAR",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x37d7",
+      "pid": "0x2401",
+      "name": "Flydigi Vader 4 / Apex 4 Pro",
+      "brand": "Flydigi",
+      "kind": "controller",
+      "protocol": "flydigi_v2_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_GYRO",
+        "CAP_LIGHTBAR",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x413d",
+      "pid": "0x2104",
+      "name": "BIGBIG WON Rainbow 2 Pro / Blitz 2 (ZKM)",
+      "brand": "BIGBIG WON",
+      "kind": "controller",
+      "protocol": "bigbigwon_zkm",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_GYRO",
+        "CAP_LIGHTBAR",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0xe2b7",
+      "pid": "0x122c",
+      "name": "BIGBIG WON Storm",
+      "brand": "BIGBIG WON",
+      "kind": "controller",
+      "protocol": "dinput_hid",
+      "capabilities": [
+        "CAP_RUMBLE"
+      ]
+    },
+    {
+      "vid": "0x2345",
+      "pid": "0xe062",
+      "name": "EasySMX D10 Receiver",
+      "brand": "EasySMX",
+      "kind": "controller",
+      "protocol": "easysmx_d10",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_GYRO",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x2345",
+      "pid": "0xe00b",
+      "name": "Machenike G5 Pro",
+      "brand": "Machenike",
+      "kind": "controller",
+      "protocol": "dinput_hid",
+      "capabilities": [
+        "CAP_BATTERY_STATUS",
+        "CAP_RUMBLE",
+        "CAP_GYRO",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc21d",
+      "name": "Logitech Gamepad F310",
+      "brand": "Logitech",
+      "kind": "controller",
+      "protocol": "xinput",
+      "capabilities": [
+        "CAP_XINPUT"
+      ]
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc21e",
+      "name": "Logitech Gamepad F510",
+      "brand": "Logitech",
+      "kind": "controller",
+      "protocol": "xinput",
+      "capabilities": [
+        "CAP_RUMBLE"
+      ]
+    },
+    {
+      "vid": "0x046d",
+      "pid": "0xc21f",
+      "name": "Logitech Gamepad F710",
+      "brand": "Logitech",
+      "kind": "controller",
+      "protocol": "xinput",
+      "capabilities": [
+        "CAP_RUMBLE"
+      ]
+    },
+    {
+      "vid": "0x28de",
+      "pid": "0x1142",
+      "name": "Valve Steam Controller",
+      "brand": "Valve",
+      "kind": "controller",
+      "protocol": "steam_hid",
+      "capabilities": [
+        "CAP_RUMBLE",
+        "CAP_GYRO",
+        "CAP_TOUCHPAD",
+        "CAP_PADDLES"
+      ]
+    },
+    {
+      "vid": "0x28de",
+      "pid": "0x1205",
+      "name": "Valve Steam Deck Controller",
+      "brand": "Valve",
+      "kind": "controller",
+      "protocol": "steam_hid",
+      "capabilities": [
+        "CAP_RUMBLE",
+        "CAP_GYRO",
+        "CAP_TOUCHPAD",
+        "CAP_PADDLES"
+      ]
+    }
+  ]
+}

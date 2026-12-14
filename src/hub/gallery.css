@@ -1,0 +1,219 @@
+/* The entire product and caption are one keyboard-accessible target. */
+.hub-page.hub-overview-page {
+  max-width: 1152px;
+  min-height: 100%;
+  align-content: center;
+  padding-block: 30px 62px;
+  gap: 14px;
+}
+.hub-overview-page .hub-page-head { align-items: center; padding-inline: 2%; }
+.hub-overview-page .hub-page-head h1 { font-size: 26px; letter-spacing: -.035em; }
+.hub-device-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px 24px;
+}
+.hub-device-grid > :is(.hub-empty, .hub-scanning-card) { grid-column: 1 / -1; }
+.hub-device-grid .gear-tile:only-child { grid-column: 1 / -1; width: min(100%, 560px); justify-self: center; }
+.gear-tile {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  height: clamp(350px, 58vh, 532px);
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-1);
+  cursor: pointer;
+  text-align: center;
+}
+@media (min-width: 1000px) {
+  .hub-device-grid:has(.gear-tile:nth-child(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .hub-device-grid:has(.gear-tile:nth-child(3)) .gear-tile { height: clamp(270px, 40vh, 380px); }
+}
+.gear-photo {
+  display: grid;
+  place-items: center;
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  isolation: isolate;
+  color: var(--text-3);
+  pointer-events: none;
+}
+.gear-photo::before, .gear-photo::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+}
+.gear-photo::before {
+  inset: -5% 0;
+  background: radial-gradient(ellipse closest-side, color-mix(in srgb, var(--text-2) 16%, transparent), transparent);
+}
+.gear-photo::after {
+  bottom: 4%;
+  width: 70%;
+  height: 9%;
+  background: radial-gradient(ellipse closest-side, rgb(0 0 0 / .30), transparent);
+  filter: blur(5px);
+}
+.gear-photo img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 14px 14px rgb(0 0 0 / .22));
+}
+.gear-photo.is-mouse.cutout img { height: 134%; width: 115%; max-width: none; }
+.gear-caption { display: grid; gap: 10px; min-width: 0; padding-top: 15px; }
+.gear-caption strong {
+  font-size: clamp(16px, 1.6vw, 21px);
+  font-weight: 640;
+  letter-spacing: -.03em;
+  overflow-wrap: anywhere;
+}
+.gear-open { position: absolute; margin: .25em 0 0 6px; color: var(--accent); opacity: 0; }
+.gear-tile:is(:hover,:focus-visible) .gear-open { opacity: 1; }
+.gear-charge, .gear-connection {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-size: 12px;
+}
+.gear-connection { color: var(--text-2); gap: 8px 12px; flex-wrap: wrap; }
+.gear-connection > span + span { border-inline-start: 1px solid var(--line-2); padding-inline-start: 12px; }
+.gear-connection .hub-device-badge { font-size: inherit; background: none; height: auto; padding: 0; font-weight: 510; }
+.gear-charge { color: var(--text-1); font-weight: 620; font-variant-numeric: tabular-nums; }
+.gear-charge .battery-icon { color: var(--card-tone); }
+.gear-history { cursor: pointer; padding: 4px 7px; border-radius: 7px; }
+.gear-history:is(:hover,[aria-expanded=true]) { background: var(--surface-2); }
+.gear-history span { color: var(--text-2); font-weight: 500; }
+.gear-history[aria-expanded=true] > svg:last-child { transform: rotate(180deg); }
+@media (prefers-reduced-motion: no-preference) {
+  .gear-tile img { transition: transform .36s var(--ease); }
+  .gear-tile:is(:hover, :focus-visible) img { transform: translateY(-6px) scale(1.045); }
+  .gear-tile:active img { transform: scale(.99); }
+}
+.hub-view:has(> .hub-overview-page) {
+  background: radial-gradient(ellipse at 50% 42%, color-mix(in srgb, var(--accent) 5%, transparent), transparent 65%);
+}
+.hub-overview-page .gear-add {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent-line);
+  border-radius: 9px;
+}
+.hub-overview-page .gear-add:hover { background: color-mix(in srgb, var(--accent) 19%, transparent); }
+.gear-tile .gear-photo { margin: 5px 0; }
+.gear-tile.is-tone-offline .gear-photo { opacity: .5; }
+
+/* The product panel stays beside controls without affecting the embedded workspace. */
+.gear-workspace {
+  display: grid;
+  grid-template-columns: minmax(295px, 43%) minmax(0, 1fr);
+  align-items: start;
+  max-width: 1350px;
+  padding: 18px 24px 24px;
+  gap: clamp(16px, 3vw, 44px);
+  margin-inline: auto;
+}
+
+.gear-workspace .hub-page.is-detail {
+  min-width: 0;
+  gap: 10px;
+  padding: 0;
+}
+
+.gear-workspace > .hub-device-card, .gear-workspace .hub-page .om-panel {
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+}
+.gear-workspace > .hub-device-card { padding: 0; min-width: 0; }
+.gear-workspace :is(.hub-device-name-row, .hub-device-pills) { justify-content: center; text-align: center; }
+.gear-workspace .hub-device-name { font-size: 18px; }
+.gear-workspace .hub-controls { border: 0; }
+.gear-switches { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(194px, 100%), 1fr)); gap: 6px; }
+.gear-switches:empty { display: none; }
+.gear-switches .hub-toggle-row { background: var(--surface-1); border: 0; border-radius: 10px; gap: 8px; }
+.gear-switches .hub-control-title { font-size: 12px; }
+.gear-switches + .hub-control-row { border-top: 0; }
+.gear-workspace.gaming-map { grid-template-columns: minmax(0, 1fr); max-width: 620px; }
+.gaming-map .generated-map .gear-photo { height: clamp(210px, 45vh, 430px); }
+.hub-device-card .gear-photo { height: clamp(130px, 22vh, 210px); }
+.hub-device-card .hub-device-estimate { flex-wrap: wrap; padding: 8px; gap: 6px; }
+.hub-device-card .hub-device-estimate-text { white-space: normal; flex-basis: 78%; }
+.hub-device-card .hub-spark-legend { flex-wrap: wrap; gap: 4px; }
+.hub-device-card .hub-device-alias { flex-wrap: wrap; }
+.hub-device-card .hub-device-alias-input { flex-basis: 100%; }
+.hub-device-card .hub-device-name { white-space: normal; overflow-wrap: anywhere; }
+
+.gear-workspace :is(.hub-control-row, .hub-toggle-row) { padding: 10px 16px; }
+.gear-workspace .hub-control-row { gap: 6px; }
+.gear-workspace .hub-control-foot { gap: 10px; }
+.gear-workspace .hub-control-foot .hub-control-hint + .hub-control-hint { text-align: end; flex: 0 0 auto; }
+.gear-workspace .hub-choice { height: 26px; padding-inline: 11px; font-size: 12px; }
+.gear-workspace .hub-mx-host { display: flex; align-items: center; gap: 7px; min-width: 0; padding: 6px 10px; }
+.gear-workspace .hub-mx-host-num { font-size: 13px; }
+.gear-workspace .hub-eq-bands { padding: 9px; justify-content: space-evenly; gap: 3px; }
+.gear-workspace .hub-eq-band { width: auto; min-width: 0; gap: 4px; }
+.gear-workspace .hub-eq-slider { height: 93px; }
+.gear-workspace .hub-eq-slider input[type="range"] { width: 93px; position: absolute; }
+.gear-workspace .hub-eq-label { color: var(--text-2); }
+.hub-shell .hub-detail-back, .hub-shell .hub-page .om-btn { height: 28px; min-height: 28px; font-size: 12px; padding-inline: 10px; }
+.hub-shell .hub-detail-seg-btn { height: 25px; padding-inline: 10px; }
+
+@media (max-width: 740px) {
+  .gear-workspace { grid-template-columns: 1fr; padding-inline: 18px; }
+  .hub-device-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-height: 730px) {
+  .gear-workspace { padding-block: 12px 8px; gap: 12px; }
+  .gear-workspace :is(.hub-control-row, .hub-toggle-row) { padding-block: 7px; }
+  .gear-workspace .hub-control-row { gap: 4px; }
+  .gear-workspace .hub-device-card { gap: 9px; padding: 0; }
+  .gear-workspace .hub-device-card .gear-photo { height: 118px; }
+  .gear-workspace .hub-spark-svg { height: 54px; }
+  .gear-workspace .hub-eq-slider { height: 75px; }
+  .gear-workspace .hub-eq-slider input[type="range"] { width: 75px; }
+}
+
+.product-diagram { width: 86%; height: 85%; position: absolute; filter: drop-shadow(0 14px 10px #0004); }
+.gear-photo:not(.cutout):not(.is-headset) img { max-width: 88%; max-height: 84%; border-radius: 14px; }
+.generated-map { position: relative; container-type: inline-size; }
+.generated-map > strong { font-size: 12px; line-height: 32px; text-align: center; color: var(--text-2); font-weight: 500; }
+.feature-stage { display: grid; grid-template-columns: 23% 54% 23%; align-items: center; }
+.feature-stage .gear-photo { height: clamp(230px, 43vh, 370px); }
+.feature-stage .gear-photo img { max-width: 100%; max-height: 100%; }
+.feature-stage .gear-photo.is-mouse.cutout img { max-width: 112%; }
+.feature-rail { display: grid; gap: 15px; min-width: 0; }
+.feature-rail button { display: grid; justify-items: center; position: relative; gap: 5px; padding: 2px; font-size: 12px;
+  line-height: 1.25; color: var(--text-2); cursor: pointer; text-wrap: balance; overflow-wrap: anywhere; }
+.feature-rail button::after { content: ""; height: 1px; width: 29%; position: absolute; top: 15px;
+  left: calc(50% + 18px); background: linear-gradient(to right, currentColor, transparent); opacity: .5; }
+.feature-rail:last-child button::after { transform: scaleX(-1); left: auto; right: calc(50% + 18px); }
+.feature-rail b { border-radius: 50%; width: 26px; height: 26px; display: grid; place-items: center;
+  border: 1px solid var(--line-2); color: var(--text-1); background: var(--solid-2); }
+.feature-rail .lit { color: var(--accent); }
+.feature-rail .lit b { background: var(--accent); border-color: var(--accent); color: var(--ink-1); box-shadow: 0 0 0 4px var(--accent-soft); }
+@media (prefers-reduced-motion: no-preference) {
+  .feature-rail b { transition: background .16s, box-shadow .16s, border-color .16s; }
+}
+@container (max-width: 400px) {
+  .feature-stage { grid-template-columns: 1fr 1fr; gap: 8px; align-items: start; }
+  .feature-stage .gear-photo { grid-column: 1 / -1; grid-row: 1; height: 200px; }
+  .feature-rail { gap: 4px; }
+  .feature-rail button { grid-template-columns: 26px 1fr; align-items: center; justify-items: start; text-align: left; }
+  .feature-rail button::after { content: none; }
+}
+.photo-tools { position: absolute; right: 2px; top: 3px; display: flex; gap: 5px; color: var(--text-2); }
+.photo-tools :is(label, button) { display: grid; place-items: center; width: 28px; height: 28px; position: relative; border-radius: 7px; cursor: pointer; }
+.photo-tools :is(label, button):is(:hover,:focus-within) { color: var(--accent); background: var(--accent-soft); }
+.photo-tools input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+.driver-notes { padding: 12px 16px; font-size: 12px; color: var(--text-2); }
+.driver-notes summary { cursor: pointer; }
+.driver-notes p { margin-top: 8px; line-height: 1.6; }
+.gear-workspace [data-feature]:focus-within { background: var(--surface-1); border-radius: 9px; }

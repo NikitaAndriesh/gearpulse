@@ -1,0 +1,61 @@
+name: Device Support Request
+description: Request support or protocol additions for a mouse, keyboard, headset, or battery device
+title: "[Device]: "
+labels: ["device-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        To add a new device to GearPulse, we need its USB/Bluetooth VID & PID and HID usage pages.
+        You can generate a **privacy-masked HID support report** inside GearPulse (serial numbers and OS device paths are stripped automatically).
+
+  - type: input
+    id: device_name
+    attributes:
+      label: Brand & Model Name
+      placeholder: "e.g., Logitech MX Master 4 / SteelSeries Arctis Nova 7"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Device Category
+      options:
+        - Mouse
+        - Keyboard
+        - Wireless Headset
+        - Controller / Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection Method
+      options:
+        - 2.4 GHz Wireless Receiver / Dongle
+        - Logitech Bolt / Unifying Receiver
+        - USB Wired
+        - Bluetooth
+    validations:
+      required: true
+
+  - type: input
+    id: vid_pid
+    attributes:
+      label: VID / PID (if known)
+      placeholder: "e.g., VID 0x046D / PID 0xB034"
+
+  - type: textarea
+    id: hid_dump
+    attributes:
+      label: Privacy-Masked HID Support Report
+      description: Paste the output from GearPulse's HID support dump here.
+      render: json
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Notes
+      description: Link to upstream support in OpenMouse, HeadsetControl, or WDBM if applicable.

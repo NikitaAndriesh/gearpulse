@@ -1,0 +1,9 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "feedback",
+  "description": "Allow main and panel windows to open external GitHub issue and discussion URLs via the shell plugin",
+  "windows": ["main", "panel"],
+  "permissions": [
+    "shell:allow-open"
+  ]
+}

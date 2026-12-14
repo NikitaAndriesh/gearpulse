@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 328 104" width="328" height="104" fill="none">
+  <defs>
+    <linearGradient id="wmCardBg" x1="16" y1="0" x2="312" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141916" />
+      <stop offset="55%" stop-color="#0d100f" />
+      <stop offset="100%" stop-color="#080a09" />
+    </linearGradient>
+
+    <linearGradient id="wmCardBorder" x1="164" y1="2" x2="164" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5dde89" stop-opacity="0.40" />
+      <stop offset="50%" stop-color="#22c55e" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.08" />
+    </linearGradient>
+
+    <radialGradient id="wmGlow" cx="52" cy="52" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="wmTileBg" x1="20" y1="14" x2="84" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#181f1b" />
+      <stop offset="100%" stop-color="#080a09" />
+    </linearGradient>
+
+    <linearGradient id="wmTileRim" x1="52" y1="14" x2="52" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5dde89" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.12" />
+    </linearGradient>
+
+    <linearGradient id="wmHeadset" x1="28" y1="28" x2="76" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6ef29c" />
+      <stop offset="55%" stop-color="#2ed573" />
+      <stop offset="100%" stop-color="#18a54e" />
+    </linearGradient>
+
+    <linearGradient id="wmPulse" x1="38" y1="40" x2="66" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5dde89" />
+      <stop offset="50%" stop-color="#cbffe0" />
+      <stop offset="100%" stop-color="#22c55e" />
+    </linearGradient>
+
+    <clipPath id="wmCardClip">
+      <rect x="2" y="2" width="324" height="100" rx="24" />
+    </clipPath>
+    <clipPath id="wmTileClip">
+      <rect x="14" y="14" width="76" height="76" rx="18" />
+    </clipPath>
+  </defs>
+
+  <!-- Obsidian pill container ensures crisp contrast on both dark and light GitHub themes -->
+  <g clip-path="url(#wmCardClip)">
+    <rect x="2" y="2" width="324" height="100" rx="24" fill="url(#wmCardBg)" />
+    <rect x="2" y="2" width="324" height="100" rx="24" fill="url(#wmGlow)" />
+    <rect x="2" y="2" width="324" height="100" rx="24" stroke="url(#wmCardBorder)" stroke-width="2.5" />
+  </g>
+
+  <!-- Icon Tile (76x76 at 14,14) -->
+  <g clip-path="url(#wmTileClip)">
+    <rect x="14" y="14" width="76" height="76" rx="18" fill="url(#wmTileBg)" />
+    <rect x="14" y="14" width="76" height="76" rx="18" stroke="url(#wmTileRim)" stroke-width="2" />
+  </g>
+
+  <!-- Scaled Headset + Pulse Mark (0.0742 * 1024 = 76) -->
+  <g transform="translate(14, 14) scale(0.07421875)">
+    <path
+      d="M 212 564 C 212 340, 336 226, 512 226 C 688 226, 812 340, 812 564"
+      stroke="url(#wmHeadset)"
+      stroke-width="62"
+      stroke-linecap="round"
+    />
+    <rect x="160" y="492" width="104" height="272" rx="52" fill="url(#wmHeadset)" />
+    <rect x="760" y="492" width="104" height="272" rx="52" fill="url(#wmHeadset)" />
+    <path
+      d="M 332 586 L 392 586 L 428 652 L 492 364 L 552 742 L 598 542 L 628 586 L 692 586"
+      stroke="url(#wmPulse)"
+      stroke-width="48"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+
+  <!-- Wordmark -->
+  <text
+    x="108"
+    y="65"
+    font-family="'Segoe UI', 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"
+    font-size="40"
+    font-weight="700"
+    letter-spacing="-0.8"
+  >
+    <tspan fill="#eef0f2">Gear</tspan><tspan fill="#5dde89">Pulse</tspan>
+  </text>
+</svg>

@@ -1,0 +1,394 @@
+.hub-device-card {
+  --card-tone: var(--ok);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 260px;
+  padding: 18px 18px 15px;
+  border-radius: var(--hub-card-r);
+  border: 1px solid var(--hub-card-border);
+  background: var(--sheen), linear-gradient(var(--surface-1), var(--surface-1)), var(--ink-1);
+  box-shadow: inset 0 1px 0 var(--hub-card-top), 0 8px 28px -16px rgb(var(--shade-rgb) / 0.55);
+  overflow: hidden;
+  transition:
+    border-color var(--t-base) var(--ease),
+    transform var(--t-base) var(--ease),
+    box-shadow var(--t-base) var(--ease);
+}
+
+:is(.hub-device-card, .gear-tile).is-tone-healthy {
+  --card-tone: var(--ok);
+}
+
+:is(.hub-device-card, .gear-tile).is-tone-charging {
+  --card-tone: var(--info);
+}
+
+:is(.hub-device-card, .gear-tile).is-tone-low {
+  --card-tone: var(--warn);
+  border-color: color-mix(in srgb, var(--warn) 34%, var(--hub-card-border));
+}
+
+:is(.hub-device-card, .gear-tile).is-tone-critical {
+  --card-tone: var(--bad);
+  border-color: color-mix(in srgb, var(--bad) 40%, var(--hub-card-border));
+}
+
+:is(.hub-device-card, .gear-tile).is-tone-asleep,
+:is(.hub-device-card, .gear-tile).is-tone-offline {
+  --card-tone: var(--text-3);
+}
+
+.hub-device-card-head {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+}
+
+.hub-device-identity {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  flex: 1;
+}
+
+.hub-device-name-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.hub-device-name {
+  font-size: 15px;
+  font-weight: 660;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  color: var(--text-1);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hub-device-rename {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  flex: none;
+  border-radius: 6px;
+  color: var(--text-4);
+  opacity: 0.85;
+  transition: opacity var(--t-fast) var(--ease), background var(--t-fast) var(--ease), color var(--t-fast) var(--ease);
+}
+
+.hub-device-card:hover .hub-device-rename,
+.hub-device-rename:focus-visible {
+  opacity: 1;
+}
+
+.hub-device-rename:hover {
+  background: var(--surface-3);
+  color: var(--text-1);
+}
+
+.hub-device-pills {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.hub-device-via {
+  display: inline-flex;
+  align-items: center;
+  height: 21px;
+  padding-inline: 8px;
+  border-radius: 999px;
+  background: rgb(var(--tint-rgb) / 0.14);
+  border: 1px solid rgb(var(--tint-rgb) / 0.16);
+  color: var(--text-2);
+  font-size: 11px;
+  font-weight: 560;
+  white-space: nowrap;
+}
+
+.hub-device-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 21px;
+  padding-inline: 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 620;
+  white-space: nowrap;
+}
+
+.hub-device-badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.hub-device-badge.is-healthy {
+  background: color-mix(in srgb, var(--ok) 13%, transparent);
+  color: var(--ok);
+}
+
+.hub-device-badge.is-charging {
+  background: color-mix(in srgb, var(--info) 15%, transparent);
+  color: var(--info);
+}
+
+.hub-device-badge.is-low {
+  background: color-mix(in srgb, var(--warn) 16%, transparent);
+  color: var(--warn);
+}
+
+.hub-device-badge.is-asleep,
+.hub-device-badge.is-offline {
+  background: rgb(var(--tint-rgb) / 0.14);
+  box-shadow: inset 0 0 0 1px rgb(var(--tint-rgb) / 0.14);
+  color: var(--text-3);
+}
+
+.hub-device-alias {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--surface-2);
+  border: 1px solid var(--line-2);
+}
+
+.hub-device-alias-input {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Battery Intelligence forecast strip */
+.hub-device-estimate {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 11px;
+  border-radius: 9px;
+  background: var(--surface-2);
+  border: 1px solid var(--line-1);
+  color: var(--text-2);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.hub-device-estimate > svg {
+  flex: none;
+  color: var(--card-tone);
+}
+
+.hub-device-estimate.is-pending {
+  color: var(--text-3);
+}
+
+.hub-device-estimate.is-pending > svg {
+  color: var(--text-4);
+}
+
+.hub-device-estimate-text {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* On-demand sparkline chart */
+.hub-spark {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+}
+
+.hub-spark-svg {
+  width: 100%;
+  height: 78px;
+  border-radius: 10px;
+  background: var(--well);
+  border: 1px solid var(--line-1);
+  overflow: hidden;
+}
+
+.hub-spark-grid {
+  stroke: var(--line-2);
+  stroke-width: 1;
+  stroke-dasharray: 3 4;
+  vector-effect: non-scaling-stroke;
+}
+
+.hub-spark-line {
+  stroke: var(--card-tone);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.hub-spark-dot {
+  fill: var(--card-tone);
+  stroke: var(--ink-1);
+  stroke-width: 1.5;
+}
+
+.hub-spark-legend {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--text-4);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.hub-spark-legend-stats {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-3);
+}
+
+.hub-spark-placeholder {
+  display: grid;
+  place-items: center;
+  height: 78px;
+  padding-inline: 14px;
+  border-radius: 10px;
+  background: var(--well);
+  border: 1px dashed var(--line-2);
+  color: var(--text-4);
+  font-size: 12px;
+  text-align: center;
+}
+
+/* Animated initial scanning card */
+.hub-scanning-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 260px;
+  padding: 32px 24px;
+  border-radius: var(--hub-card-r);
+  border: 1px solid var(--hub-card-border);
+  background:
+    radial-gradient(
+      260px 160px at 50% 0%,
+      color-mix(in srgb, var(--accent) 12%, transparent),
+      transparent 75%
+    ),
+    var(--sheen),
+    linear-gradient(var(--surface-1), var(--surface-1)),
+    var(--ink-1);
+  box-shadow: inset 0 1px 0 var(--hub-card-top), 0 8px 28px -16px rgb(var(--shade-rgb) / 0.55);
+  text-align: center;
+  overflow: hidden;
+}
+
+.hub-scan-beacon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 68px;
+  height: 68px;
+}
+
+.hub-scan-core {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-line);
+  color: var(--accent);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.1);
+}
+
+.hub-scan-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1.5px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  animation: hub-scan-pulse 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.hub-scan-ring.is-inner {
+  animation-delay: 0.75s;
+}
+
+.hub-scan-title {
+  font-size: 15.5px;
+  font-weight: 660;
+  letter-spacing: -0.015em;
+  color: var(--text-1);
+}
+
+.hub-scan-body {
+  max-width: 36ch;
+  color: var(--text-3);
+  font-size: var(--fs-meta);
+  line-height: 1.5;
+}
+
+.hub-scan-bar {
+  position: relative;
+  width: min(210px, 75%);
+  height: 4px;
+  margin-top: 4px;
+  border-radius: 999px;
+  background: rgb(var(--tint-rgb) / 0.16);
+  box-shadow: inset 0 0 0 1px rgb(var(--tint-rgb) / 0.12);
+  overflow: hidden;
+}
+
+.hub-scan-bar-fill {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: 44%;
+  border-radius: inherit;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--accent),
+    color-mix(in srgb, var(--accent) 70%, white),
+    transparent
+  );
+  animation: hub-scan-sweep 1.55s ease-in-out infinite;
+}
+
+@keyframes hub-scan-pulse {
+  0% {
+    transform: scale(0.72);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+@keyframes hub-scan-sweep {
+  0% {
+    transform: translateX(-110%);
+  }
+  100% {
+    transform: translateX(250%);
+  }
+}

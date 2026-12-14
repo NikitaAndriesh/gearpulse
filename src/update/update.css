@@ -1,0 +1,312 @@
+/* Compact floating update card aligned with GearPulse design tokens. */
+
+.gp-update-card {
+  position: fixed;
+  z-index: 95;
+  inset-inline-end: 20px;
+  bottom: 20px;
+  width: min(376px, calc(100vw - 40px));
+  display: grid;
+  gap: 12px;
+  padding: 14px 15px;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--accent-line);
+  background:
+    linear-gradient(180deg, rgb(var(--accent-rgb) / 0.08), transparent 52%),
+    var(--sheen),
+    var(--solid-2);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.08),
+    var(--shadow-float);
+  color: var(--text-1);
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  animation: gp-update-enter var(--t-base) var(--ease) both;
+}
+
+.gp-update-card.is-error {
+  border-color: color-mix(in srgb, var(--bad) 45%, transparent);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--bad) 8%, transparent), transparent 52%),
+    var(--sheen),
+    var(--solid-2);
+}
+
+.gp-update-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.gp-update-badge {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex: none;
+  border-radius: var(--r-sm);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-line);
+  color: var(--accent);
+}
+
+.gp-update-badge.is-error {
+  background: color-mix(in srgb, var(--bad) 14%, transparent);
+  border-color: color-mix(in srgb, var(--bad) 36%, transparent);
+  color: var(--bad);
+}
+
+.gp-update-heading {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+
+.gp-update-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.gp-update-title {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 640;
+  letter-spacing: -0.01em;
+  color: var(--text-1);
+}
+
+.gp-update-version {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding-inline: 7px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-line);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.gp-update-subtitle {
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  font-variant-numeric: tabular-nums;
+}
+
+.gp-update-close {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  flex: none;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--text-3);
+  cursor: pointer;
+  transition: background var(--t-fast) var(--ease), color var(--t-fast) var(--ease);
+}
+
+.gp-update-close:hover {
+  background: var(--surface-3);
+  color: var(--text-1);
+}
+
+.gp-update-notes {
+  max-height: 112px;
+  overflow-y: auto;
+  padding: 9px 11px;
+  border-radius: var(--r-sm);
+  background: var(--well);
+  border: 1px solid var(--line-1);
+  color: var(--text-2);
+  font-size: var(--fs-meta);
+  line-height: 1.5;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.gp-update-progress-wrap {
+  display: grid;
+  gap: 7px;
+}
+
+.gp-update-progress-track {
+  position: relative;
+  height: 7px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--well);
+  box-shadow: var(--inset-shadow);
+}
+
+.gp-update-progress-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--accent) 82%, transparent),
+    var(--accent)
+  );
+  box-shadow: 0 0 10px rgb(var(--accent-rgb) / 0.45);
+  transition: width var(--t-fast) var(--ease);
+}
+
+.gp-update-progress-track.is-indeterminate .gp-update-progress-fill {
+  width: 38%;
+  animation: gp-update-indeterminate 1.2s var(--ease) infinite;
+}
+
+.gp-update-progress-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--text-2);
+  font-size: var(--fs-small);
+  font-variant-numeric: tabular-nums;
+}
+
+.gp-update-percent {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.gp-update-error {
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: var(--r-sm);
+  background: color-mix(in srgb, var(--bad) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--bad) 28%, transparent);
+  color: var(--text-2);
+  font-size: var(--fs-small);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.gp-update-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.gp-update-actions.is-end {
+  justify-content: flex-end;
+}
+
+.gp-update-action-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.gp-update-skip {
+  padding: 4px 2px;
+  border: 0;
+  background: transparent;
+  color: var(--text-3);
+  font-size: var(--fs-small);
+  font-weight: 500;
+  cursor: pointer;
+  transition: color var(--t-fast) var(--ease);
+}
+
+.gp-update-skip:hover {
+  color: var(--text-1);
+}
+
+.gp-update-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 29px;
+  padding-inline: 11px;
+  border: 0;
+  border-radius: var(--r-sm);
+  font-size: var(--fs-meta);
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background var(--t-fast) var(--ease),
+    color var(--t-fast) var(--ease),
+    opacity var(--t-fast) var(--ease);
+}
+
+.gp-update-btn.is-ghost {
+  background: var(--surface-2);
+  color: var(--text-2);
+  box-shadow: inset 0 0 0 1px var(--line-1);
+}
+
+.gp-update-btn.is-ghost:hover {
+  background: var(--surface-3);
+  color: var(--text-1);
+}
+
+.gp-update-btn.is-primary {
+  background: var(--accent);
+  color: var(--on-accent);
+  box-shadow: var(--primary-shadow);
+}
+
+.gp-update-btn.is-primary:hover {
+  background: color-mix(in srgb, var(--accent) 88%, white);
+}
+
+.gp-update-card :is(button):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.gp-update-spin {
+  animation: gp-update-spin 950ms linear infinite;
+}
+
+@keyframes gp-update-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes gp-update-indeterminate {
+  0% {
+    transform: translateX(-110%);
+  }
+  100% {
+    transform: translateX(280%);
+  }
+}
+
+@keyframes gp-update-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gp-update-card,
+  .gp-update-progress-track.is-indeterminate .gp-update-progress-fill,
+  .gp-update-spin {
+    animation: none;
+  }
+  .gp-update-progress-fill {
+    transition: none;
+  }
+}
